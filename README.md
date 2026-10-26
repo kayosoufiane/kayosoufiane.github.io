@@ -22,7 +22,8 @@ Bienvenue sur le dépôt du site personnel et portfolio de **Soufiane KHATTAB**,
 - **Filtre Interactif de Compétences :** Navigation dynamique par domaines (IA & Data, Cloud & DevOps, Architecture, Backend & Logiciel).
 - **Parcours & Chronologie :** Présentation détaillée des 13 missions professionnelles majeures (AFD, CMA-CGM, DILA, PwC, Softeam, CA-CIB, etc.).
 - **Optimisé pour l'Impression / PDF :** Styles `@media print` dédiés pour générer un CV PDF propre directement via le navigateur (`Ctrl+P` ou bouton *Imprimer / PDF*).
-- **Performance & Hébergement GitHub Pages :** Aucun pipeline de build lourd requis, servit instantanément par GitHub Pages via CDN (Tailwind CSS, FontAwesome 6, Google Fonts).
+- **Performance & Hébergement GitHub Pages :** Servit instantanément par GitHub Pages via CDN (Tailwind CSS, FontAwesome 6, Google Fonts).
+- **Core Web Vitals, A11y & SEO :** Optimisations LCP (image WebP -93% de bande passante, preloading), accessibilité WCAG 2.1 AA (skip-link clavier, attributs ARIA, cibles tactiles >=44px), cartes OpenGraph pour aperçu réseaux sociaux (LinkedIn, WhatsApp) et données structurées JSON-LD (Schema.org).
 
 ---
 

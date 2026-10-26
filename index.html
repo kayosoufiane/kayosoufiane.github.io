@@ -24,10 +24,76 @@
         }
     </script>
     
-    <!-- Meta SEO -->
+    <!-- Meta SEO & Canonical -->
     <meta name="description" content="Portfolio et CV de Soufiane KHATTAB, Architecte Solution & Enterprise AI Architect avec plus de 18 ans d'expérience (Cloud, IA, TOGAF, Kubernetes, Microservices).">
     <meta name="author" content="Soufiane KHATTAB">
+    <link rel="canonical" href="https://kayosoufiane.github.io/">
     <link rel="shortcut icon" href="man.ico">
+
+    <!-- LCP Performance Optimization (Preload Critical Hero Image) -->
+    <link rel="preload" as="image" href="assets/images/image.webp" type="image/webp" fetchpriority="high">
+
+    <!-- Open Graph & Social Preview Cards (LinkedIn, WhatsApp, Slack) -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Soufiane KHATTAB | Architecte Solution & Enterprise AI">
+    <meta property="og:description" content="Portfolio & CV de Soufiane KHATTAB, Architecte Solution & Enterprise AI (18+ ans d'expérience, Cloud, IA, TOGAF, Kubernetes, EMBA 2025).">
+    <meta property="og:url" content="https://kayosoufiane.github.io/">
+    <meta property="og:image" content="https://kayosoufiane.github.io/assets/images/image.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Soufiane KHATTAB Portfolio">
+
+    <!-- Twitter Card Preview -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Soufiane KHATTAB | Architecte Solution & Enterprise AI">
+    <meta name="twitter:description" content="Portfolio & CV de Soufiane KHATTAB, Architecte Solution & Enterprise AI (18+ ans d'expérience, Cloud, IA, TOGAF, Kubernetes).">
+    <meta name="twitter:image" content="https://kayosoufiane.github.io/assets/images/image.png">
+
+    <!-- Structured Data JSON-LD (Schema.org / Google & AI Search Indexing) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Soufiane KHATTAB",
+      "jobTitle": "Architecte Solution & Enterprise AI Architect",
+      "description": "Architecte Solution avec plus de 18 ans d'expérience (Cloud, IA Générative & RAG, Kubernetes, Microservices, TOGAF, Executive MBA).",
+      "url": "https://kayosoufiane.github.io/",
+      "image": "https://kayosoufiane.github.io/assets/images/image.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Paris",
+        "addressRegion": "Île-de-France",
+        "addressCountry": "FR"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/soufiane-khattab/",
+        "https://github.com/kayosoufiane",
+        "https://www.orias.fr/home/showIntermediaire/850496373"
+      ],
+      "alumniOf": [
+        {
+          "@type": "EducationalOrganization",
+          "name": "Executive MBA",
+          "award": "Promotion 2025"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "Université de Lorraine",
+          "award": "Master 2 Informatique & Modélisation (2007-2009)"
+        }
+      ],
+      "knowsAbout": [
+        "Enterprise Architecture",
+        "TOGAF",
+        "Generative AI & LLM/RAG",
+        "Cloud Architecture (AWS, Azure, GCP, IBM)",
+        "Kubernetes & Docker (CKAD)",
+        "DevOps & Microservices",
+        "Wealth Management & Family Office"
+      ]
+    }
+    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -154,15 +220,23 @@
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen font-sans selection:bg-brand-500 selection:text-white transition-colors duration-300">
 
+    <!-- Skip Link for Keyboard Navigation (WCAG 2.4.1 A11y) -->
+    <a href="#about" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2.5 focus:bg-brand-600 focus:text-white focus:rounded-xl focus:shadow-xl focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-500 font-semibold text-sm transition-all">
+        Aller au contenu principal
+    </a>
+
     <!-- Top Glow Gradient Background (Decor) -->
-    <div class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-br from-blue-500/10 via-indigo-500/10 to-teal-500/10 blur-3xl pointer-events-none -z-10 dark:from-blue-600/15 dark:via-indigo-600/10 dark:to-teal-600/10"></div>
+    <div class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-br from-blue-500/10 via-indigo-500/10 to-teal-500/10 blur-3xl pointer-events-none -z-10 dark:from-blue-600/15 dark:via-indigo-600/10 dark:to-teal-600/10" aria-hidden="true"></div>
 
     <!-- Navigation Bar -->
-    <nav class="sticky top-0 z-50 glass-panel border-b border-slate-200/80 dark:border-slate-800/80 transition-all duration-300">
+    <nav aria-label="Navigation principale" class="sticky top-0 z-50 glass-panel border-b border-slate-200/80 dark:border-slate-800/80 transition-all duration-300">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <a href="#" class="flex items-center gap-3 group">
-                <div class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-brand-500/30 group-hover:ring-brand-500 transition-all">
-                    <img src="assets/images/image.png" alt="Soufiane KHATTAB" class="w-full h-full object-cover">
+            <a href="#" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-lg p-1" aria-label="Accueil - Soufiane KHATTAB">
+                <div class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-brand-500/30 group-hover:ring-brand-500 transition-all shrink-0">
+                    <picture>
+                        <source srcset="assets/images/image.webp" type="image/webp">
+                        <img src="assets/images/image.png" alt="Soufiane KHATTAB" width="40" height="40" class="w-full h-full object-cover">
+                    </picture>
                 </div>
                 <div>
                     <span class="font-bold text-slate-900 dark:text-white tracking-tight text-lg group-hover:text-brand-600 dark:group-hover:text-brand-500 transition-colors">Soufiane KHATTAB</span>
@@ -170,47 +244,47 @@
                 </div>
             </a>
 
-            <!-- Desktop Links -->
+            <!-- Desktop Links with ScrollSpy support -->
             <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
-                <a href="#about" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Profil</a>
-                <a href="#competences" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Compétences</a>
-                <a href="#experiences" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Expériences</a>
-                <a href="#certifications" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Certifications</a>
-                <a href="#formations" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Formations</a>
-                <a href="#contact" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Contact</a>
+                <a href="#about" class="nav-link hover:text-brand-600 dark:hover:text-brand-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded px-1">Profil</a>
+                <a href="#competences" class="nav-link hover:text-brand-600 dark:hover:text-brand-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded px-1">Compétences</a>
+                <a href="#experiences" class="nav-link hover:text-brand-600 dark:hover:text-brand-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded px-1">Expériences</a>
+                <a href="#certifications" class="nav-link hover:text-brand-600 dark:hover:text-brand-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded px-1">Certifications</a>
+                <a href="#formations" class="nav-link hover:text-brand-600 dark:hover:text-brand-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded px-1">Formations</a>
+                <a href="#contact" class="nav-link hover:text-brand-600 dark:hover:text-brand-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded px-1">Contact</a>
             </div>
 
             <!-- Actions -->
-            <div class="flex items-center gap-3">
+            <div class="flex items-center gap-2 sm:gap-3">
                 <!-- Theme Toggle Button -->
-                <button id="theme-toggle" type="button" aria-label="Basculer le thème clair/sombre" class="w-9 h-9 rounded-lg flex items-center justify-center text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-all focus:outline-none focus:ring-2 focus:ring-brand-500">
-                    <i id="theme-toggle-dark-icon" class="fas fa-moon hidden text-base"></i>
-                    <i id="theme-toggle-light-icon" class="fas fa-sun hidden text-base text-amber-400"></i>
+                <button id="theme-toggle" type="button" aria-label="Basculer le thème clair ou sombre" class="w-10 h-10 rounded-xl flex items-center justify-center text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-all focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    <i id="theme-toggle-dark-icon" class="fas fa-moon hidden text-base" aria-hidden="true"></i>
+                    <i id="theme-toggle-light-icon" class="fas fa-sun hidden text-base text-amber-400" aria-hidden="true"></i>
                 </button>
 
                 <!-- Print CV Button -->
-                <button onclick="window.print()" id="print-btn" title="Imprimer ou enregistrer en PDF" class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all shadow-sm">
-                    <i class="fas fa-file-pdf text-rose-500"></i>
+                <button onclick="window.print()" id="print-btn" type="button" aria-label="Imprimer le CV ou l'enregistrer en PDF" title="Imprimer ou enregistrer en PDF" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    <i class="fas fa-file-pdf text-rose-500" aria-hidden="true"></i>
                     <span>Imprimer / PDF</span>
                 </button>
 
                 <!-- Mobile menu toggle -->
-                <button id="mobile-menu-btn" class="md:hidden w-9 h-9 flex items-center justify-center rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
-                    <i class="fas fa-bars text-lg"></i>
+                <button id="mobile-menu-btn" type="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden w-10 h-10 flex items-center justify-center rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    <i class="fas fa-bars text-lg" aria-hidden="true"></i>
                 </button>
             </div>
         </div>
 
         <!-- Mobile Navigation Menu -->
         <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-4 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 space-y-2">
-            <a href="#about" class="block px-3 py-2 rounded-md text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Profil</a>
-            <a href="#competences" class="block px-3 py-2 rounded-md text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Compétences</a>
-            <a href="#experiences" class="block px-3 py-2 rounded-md text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Expériences</a>
-            <a href="#certifications" class="block px-3 py-2 rounded-md text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Certifications</a>
-            <a href="#formations" class="block px-3 py-2 rounded-md text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Formations</a>
-            <a href="#contact" class="block px-3 py-2 rounded-md text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Contact</a>
-            <button onclick="window.print()" class="w-full mt-2 flex items-center justify-center gap-2 px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold">
-                <i class="fas fa-file-pdf text-rose-500"></i> Imprimer / Télécharger en PDF
+            <a href="#about" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Profil</a>
+            <a href="#competences" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Compétences</a>
+            <a href="#experiences" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Expériences</a>
+            <a href="#certifications" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Certifications</a>
+            <a href="#formations" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Formations</a>
+            <a href="#contact" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Contact</a>
+            <button onclick="window.print()" type="button" aria-label="Imprimer ou enregistrer en PDF" class="w-full mt-2 flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                <i class="fas fa-file-pdf text-rose-500" aria-hidden="true"></i> Imprimer / Télécharger en PDF
             </button>
         </div>
     </nav>
@@ -225,7 +299,10 @@
                     <!-- Photo with Status Ring -->
                     <div class="relative shrink-0">
                         <div class="w-36 h-36 sm:w-44 sm:h-44 rounded-2xl overflow-hidden ring-4 ring-white dark:ring-slate-800 shadow-2xl relative">
-                            <img src="assets/images/image.png" alt="Soufiane KHATTAB" class="w-full h-full object-cover">
+                            <picture>
+                                <source srcset="assets/images/image.webp" type="image/webp">
+                                <img src="assets/images/image.png" alt="Portrait professionnel de Soufiane KHATTAB" width="176" height="176" fetchpriority="high" class="w-full h-full object-cover">
+                            </picture>
                         </div>
                         <!-- Availability Badge -->
                         <div class="absolute -bottom-2 -right-2 bg-emerald-500 text-white text-[11px] font-semibold px-2.5 py-1 rounded-full shadow-lg flex items-center gap-1.5 border-2 border-white dark:border-slate-900">
@@ -1361,20 +1438,46 @@
             updateThemeIcons();
         });
 
-        // --- 2. Mobile Menu Toggle ---
+        // --- 2. Mobile Menu Toggle (Accessible) ---
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
 
         mobileMenuBtn.addEventListener('click', function() {
-            mobileMenu.classList.toggle('hidden');
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', !isHidden);
         });
 
         // Close mobile menu on click
         mobileMenu.querySelectorAll('a').forEach(link => {
             link.addEventListener('click', () => {
                 mobileMenu.classList.add('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
             });
         });
+
+        // --- 2.bis Navigation ScrollSpy ---
+        const scrollSections = document.querySelectorAll('section[id]');
+        const desktopNavLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let currentSection = '';
+            const scrollPosition = window.pageYOffset + 140;
+            scrollSections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+
+            desktopNavLinks.forEach(link => {
+                if (link.getAttribute('href') === '#' + currentSection) {
+                    link.classList.add('text-brand-600', 'dark:text-brand-400', 'font-bold');
+                } else {
+                    link.classList.remove('text-brand-600', 'dark:text-brand-400', 'font-bold');
+                }
+            });
+        }, { passive: true });
 
         // --- 3. Interactive Skill Filtering ---
         function filterSkills(category) {
