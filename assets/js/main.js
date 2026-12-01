@@ -6,7 +6,7 @@
 (function () {
     'use strict';
 
-    var ACTIVE_FILTER_CLASSES = 'skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-brand-600 text-slate-50 transition-all duration-200 active:scale-[0.98] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500';
+    var ACTIVE_FILTER_CLASSES = 'skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-brand-700 hover:bg-brand-800 text-slate-50 transition-all duration-200 active:scale-[0.98] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500';
     var INACTIVE_FILTER_CLASSES = 'skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300/80 dark:hover:bg-slate-700 transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500';
 
     function prefersReducedMotion() {
@@ -66,7 +66,7 @@
         function setActiveLink(activeId) {
             navLinks.forEach(function (link) {
                 var isActive = link.getAttribute('href') === '#' + activeId;
-                link.classList.toggle('text-brand-600', isActive);
+                link.classList.toggle('text-brand-700', isActive);
                 link.classList.toggle('dark:text-brand-400', isActive);
                 link.classList.toggle('font-semibold', isActive);
             });
