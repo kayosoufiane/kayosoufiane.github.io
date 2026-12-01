@@ -93,9 +93,9 @@
 
             exp_label_context: "Contexte :",
             exp_label_sector: "Secteur :",
-            exp_earlier_summary: "CA-CIB • ASP • ERDF (Enedis) • LCH.Clearnet • Atos Worldline • GRDF",
-            exp_earlier_show: "Voir le parcours antérieur (2008 – 2017 • 8 missions)",
-            exp_earlier_hide: "Masquer le parcours antérieur (2008 – 2017)",
+            exp_earlier_summary: "CA-CIB, ASP, ERDF (Enedis), LCH.Clearnet, Atos Worldline, GRDF",
+            exp_earlier_show: "Voir le parcours antérieur (2008-2017, 8 missions)",
+            exp_earlier_hide: "Masquer le parcours antérieur (2008-2017)",
 
             // 1. AFD
             exp_afd_status: "En poste actuel",
@@ -254,7 +254,7 @@
             contact_location: "Localisation : Paris, Île-de-France • Déplacements & Télétravail acceptés",
 
             // Footer
-            footer_copyright: "© 2026 <strong>Soufiane KHATTAB</strong> • Solution &amp; AI Architect • Tous droits réservés.",
+            footer_copyright: "© 2026 <strong>Soufiane KHATTAB</strong> - Solution &amp; AI Architect",
             footer_source: "Code source",
             footer_top: "Haut de page",
             footer_top_label: "Revenir en haut de la page"
@@ -345,9 +345,9 @@
 
             exp_label_context: "Context:",
             exp_label_sector: "Sector:",
-            exp_earlier_summary: "CA-CIB • ASP • ERDF (Enedis) • LCH.Clearnet • Atos Worldline • GRDF",
-            exp_earlier_show: "View earlier experience (2008 – 2017 • 8 engagements)",
-            exp_earlier_hide: "Hide earlier experience (2008 – 2017)",
+            exp_earlier_summary: "CA-CIB, ASP, ERDF (Enedis), LCH.Clearnet, Atos Worldline, GRDF",
+            exp_earlier_show: "View earlier experience (2008-2017, 8 engagements)",
+            exp_earlier_hide: "Hide earlier experience (2008-2017)",
 
             // 1. AFD
             exp_afd_status: "Current Position",
@@ -506,7 +506,7 @@
             contact_location: "Location: Paris, France • Remote & On-site consulting",
 
             // Footer
-            footer_copyright: "© 2026 <strong>Soufiane KHATTAB</strong> • Solution &amp; AI Architect • All rights reserved.",
+            footer_copyright: "© 2026 <strong>Soufiane KHATTAB</strong> - Solution &amp; AI Architect",
             footer_source: "Source code",
             footer_top: "Back to top",
             footer_top_label: "Scroll back to top"

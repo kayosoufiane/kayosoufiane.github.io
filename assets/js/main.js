@@ -1,13 +1,17 @@
 /**
  * Interactive UI controllers for Soufiane KHATTAB's Portfolio & CV:
- * Theme toggle, Mobile drawer, Print triggers, ScrollSpy, Skill filter,
- * Earlier experiences accordion, and Anti-scraping contact decryption.
+ * Theme toggle, Mobile drawer, Print triggers, IntersectionObserver ScrollSpy,
+ * Progressive reveal, Skill filter, Earlier experiences accordion, and Contact decryption.
  */
 (function () {
     'use strict';
 
-    var ACTIVE_FILTER_CLASSES = 'skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-brand-600 text-white transition-all shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500';
-    var INACTIVE_FILTER_CLASSES = 'skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500';
+    var ACTIVE_FILTER_CLASSES = 'skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-brand-600 text-slate-50 transition-all duration-200 active:scale-[0.98] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500';
+    var INACTIVE_FILTER_CLASSES = 'skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300/80 dark:hover:bg-slate-700 transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500';
+
+    function prefersReducedMotion() {
+        return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    }
 
     function initThemeToggle() {
         var toggleBtn = document.getElementById('theme-toggle');
@@ -51,28 +55,69 @@
         });
     }
 
+    /**
+     * ScrollSpy powered by IntersectionObserver (zero scroll-frame event listeners).
+     */
     function initScrollSpy() {
         var sections = document.querySelectorAll('section[id]');
         var navLinks = document.querySelectorAll('.nav-link');
-        if (!sections.length || !navLinks.length) return;
+        if (!sections.length || !navLinks.length || typeof IntersectionObserver !== 'function') return;
 
-        window.addEventListener('scroll', function () {
-            var currentId = '';
-            var scrollPos = window.pageYOffset + 140;
-
-            sections.forEach(function (sec) {
-                if (scrollPos >= sec.offsetTop && scrollPos < sec.offsetTop + sec.offsetHeight) {
-                    currentId = sec.getAttribute('id');
-                }
-            });
-
+        function setActiveLink(activeId) {
             navLinks.forEach(function (link) {
-                var isActive = link.getAttribute('href') === '#' + currentId;
+                var isActive = link.getAttribute('href') === '#' + activeId;
                 link.classList.toggle('text-brand-600', isActive);
                 link.classList.toggle('dark:text-brand-400', isActive);
-                link.classList.toggle('font-bold', isActive);
+                link.classList.toggle('font-semibold', isActive);
             });
-        }, { passive: true });
+        }
+
+        var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    setActiveLink(entry.target.getAttribute('id'));
+                }
+            });
+        }, {
+            rootMargin: '-20% 0px -65% 0px',
+            threshold: 0
+        });
+
+        sections.forEach(function (sec) {
+            observer.observe(sec);
+        });
+    }
+
+    /**
+     * Progressive below-the-fold reveal with strict reduced-motion respect.
+     */
+    function initSectionReveal() {
+        var revealNodes = document.querySelectorAll('.reveal-section');
+        if (!revealNodes.length) return;
+
+        if (prefersReducedMotion() || typeof IntersectionObserver !== 'function') {
+            revealNodes.forEach(function (node) {
+                node.classList.add('is-visible');
+            });
+            return;
+        }
+
+        document.documentElement.classList.add('reveal-ready');
+        var observer = new IntersectionObserver(function (entries, obs) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, {
+            rootMargin: '0px 0px -6% 0px',
+            threshold: 0.05
+        });
+
+        revealNodes.forEach(function (node) {
+            observer.observe(node);
+        });
     }
 
     function initSkillFilters() {
@@ -139,8 +184,7 @@
         var topBtn = document.getElementById('scroll-top-btn');
         if (topBtn) {
             topBtn.addEventListener('click', function () {
-                var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-                window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+                window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
             });
         }
     }
@@ -176,6 +220,7 @@
         initThemeToggle();
         initMobileMenu();
         initScrollSpy();
+        initSectionReveal();
         initSkillFilters();
         initEarlierExperiencesAccordion();
         initActions();
