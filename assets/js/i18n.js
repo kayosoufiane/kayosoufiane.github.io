@@ -32,6 +32,11 @@
             nav_toggle_lang_label: "EN",
             nav_toggle_lang_mobile: "English version (EN)",
             nav_mobile_btn_label: "Ouvrir le menu de navigation",
+            nav_aria_label: "Navigation principale",
+            social_linkedin_label: "Profil LinkedIn de Soufiane KHATTAB",
+            social_github_label: "Profil GitHub de Soufiane KHATTAB",
+            contact_email_title: "Envoyer un email",
+            contact_phone_title: "Appeler par téléphone",
 
             // Hero Section
             hero_badge_available: "Disponible",
@@ -88,6 +93,9 @@
 
             exp_label_context: "Contexte :",
             exp_label_sector: "Secteur :",
+            exp_earlier_summary: "CA-CIB • ASP • ERDF (Enedis) • LCH.Clearnet • Atos Worldline • GRDF",
+            exp_earlier_show: "Voir le parcours antérieur (2008 – 2017 • 8 missions)",
+            exp_earlier_hide: "Masquer le parcours antérieur (2008 – 2017)",
 
             // 1. AFD
             exp_afd_status: "En poste actuel",
@@ -196,6 +204,11 @@
             cert_btn_credly: "Badge Credly",
             cert_btn_certificate: "Certificat",
             cert_btn_scrum: "Scrum Alliance",
+            cert_credly_title: "Vérifier le badge officiel Credly",
+            cert_aa_title: "Vérifier le diplôme officiel Automation Anywhere",
+            cert_cloudbees_title: "Vérifier le certificat officiel CloudBees",
+            cert_scrum_title: "Vérifier l'accréditation Scrum Alliance",
+            cert_orias_title_attr: "Consulter l'immatriculation sur le registre officiel ORIAS",
 
             // ORIAS Regulatory Card
             cert_orias_title: "Conseiller en Gestion de Patrimoine (CGP)",
@@ -243,7 +256,8 @@
             // Footer
             footer_copyright: "© 2026 <strong>Soufiane KHATTAB</strong> • Solution &amp; AI Architect • Tous droits réservés.",
             footer_source: "Code source",
-            footer_top: "Haut de page"
+            footer_top: "Haut de page",
+            footer_top_label: "Revenir en haut de la page"
         },
 
         en: {
@@ -270,6 +284,11 @@
             nav_toggle_lang_label: "FR",
             nav_toggle_lang_mobile: "Version française (FR)",
             nav_mobile_btn_label: "Open navigation menu",
+            nav_aria_label: "Primary navigation",
+            social_linkedin_label: "Soufiane KHATTAB's LinkedIn profile",
+            social_github_label: "Soufiane KHATTAB's GitHub profile",
+            contact_email_title: "Send an email",
+            contact_phone_title: "Call by phone",
 
             // Hero Section
             hero_badge_available: "Available",
@@ -326,6 +345,9 @@
 
             exp_label_context: "Context:",
             exp_label_sector: "Sector:",
+            exp_earlier_summary: "CA-CIB • ASP • ERDF (Enedis) • LCH.Clearnet • Atos Worldline • GRDF",
+            exp_earlier_show: "View earlier experience (2008 – 2017 • 8 engagements)",
+            exp_earlier_hide: "Hide earlier experience (2008 – 2017)",
 
             // 1. AFD
             exp_afd_status: "Current Position",
@@ -434,6 +456,11 @@
             cert_btn_credly: "Credly Badge",
             cert_btn_certificate: "Certificate",
             cert_btn_scrum: "Scrum Alliance",
+            cert_credly_title: "Verify official Credly badge",
+            cert_aa_title: "Verify official Automation Anywhere certificate",
+            cert_cloudbees_title: "Verify official CloudBees certificate",
+            cert_scrum_title: "Verify Scrum Alliance accreditation",
+            cert_orias_title_attr: "Check official ORIAS registration",
 
             // ORIAS Regulatory Card
             cert_orias_title: "Wealth Management Advisor (CGP)",
@@ -481,7 +508,8 @@
             // Footer
             footer_copyright: "© 2026 <strong>Soufiane KHATTAB</strong> • Solution &amp; AI Architect • All rights reserved.",
             footer_source: "Source code",
-            footer_top: "Back to top"
+            footer_top: "Back to top",
+            footer_top_label: "Scroll back to top"
         }
     };
 
@@ -567,6 +595,17 @@
         const currentLang = document.documentElement.lang || 'fr';
         const nextLang = (currentLang === 'fr') ? 'en' : 'fr';
         applyLanguage(nextLang);
+        try {
+            if (window.location && window.history && typeof window.history.replaceState === 'function') {
+                const url = new URL(window.location.href);
+                if (url.searchParams.has('lang')) {
+                    url.searchParams.set('lang', nextLang);
+                    window.history.replaceState({}, '', url.toString());
+                }
+            }
+        } catch (e) {
+            // Safe fallback if URL manipulation unavailable
+        }
     }
 
     /**
@@ -575,13 +614,21 @@
     function initI18n() {
         let initialLang = 'fr';
         try {
-            const saved = localStorage.getItem('user-lang');
-            if (saved === 'fr' || saved === 'en') {
-                initialLang = saved;
+            let urlLang = null;
+            if (window.location && typeof window.location.search === 'string' && typeof URLSearchParams === 'function') {
+                urlLang = new URLSearchParams(window.location.search).get('lang');
+            }
+            if (urlLang && (urlLang.toLowerCase() === 'en' || urlLang.toLowerCase() === 'fr')) {
+                initialLang = urlLang.toLowerCase();
             } else {
-                const navLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
-                if (navLang.startsWith('en')) {
-                    initialLang = 'en';
+                const saved = localStorage.getItem('user-lang');
+                if (saved === 'fr' || saved === 'en') {
+                    initialLang = saved;
+                } else {
+                    const navLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
+                    if (navLang.startsWith('en')) {
+                        initialLang = 'en';
+                    }
                 }
             }
         } catch (e) {
