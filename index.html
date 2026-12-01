@@ -186,10 +186,10 @@
     <script src="assets/js/theme-init.js"></script>
     <script src="assets/js/analytics.js" defer></script>
 </head>
-<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen font-sans selection:bg-brand-500 selection:text-white transition-colors duration-300">
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-[100dvh] font-sans selection:bg-brand-700 selection:text-slate-50 transition-colors duration-300">
 
     <!-- Skip Link for Keyboard Navigation (WCAG 2.4.1 A11y) -->
-    <a href="#about" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2.5 focus:bg-brand-700 focus:text-white focus:rounded-xl focus:shadow-xl focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-500 font-semibold text-sm transition-all" data-i18n="skip_to_content">
+    <a href="#about" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2.5 focus:bg-brand-700 focus:text-slate-50 focus:rounded-xl focus:shadow-xl focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-500 font-semibold text-sm transition-all" data-i18n="skip_to_content">
         Aller au contenu principal
     </a>
 
@@ -197,14 +197,14 @@
     <nav aria-label="Navigation principale" data-i18n-attr="aria-label:nav_aria_label" class="sticky top-0 z-50 bg-slate-50/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-colors duration-200">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             <a href="#" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-lg p-1" aria-label="Accueil - Soufiane KHATTAB" data-i18n-attr="aria-label:nav_home_label">
-                <div class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-brand-500/30 group-hover:ring-brand-500 transition-all shrink-0">
+                <div class="w-10 h-10 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 group-hover:border-brand-500 transition-colors shrink-0">
                     <picture>
                         <source srcset="assets/images/image.webp" type="image/webp">
                         <img src="assets/images/image.png" alt="Soufiane KHATTAB" width="40" height="40" class="w-full h-full object-cover">
                     </picture>
                 </div>
                 <div>
-                    <span class="font-bold text-slate-900 dark:text-white tracking-tight text-lg group-hover:text-brand-700 dark:group-hover:text-brand-500 transition-colors">Soufiane KHATTAB</span>
+                    <span class="font-bold text-slate-900 dark:text-slate-50 tracking-tight text-lg group-hover:text-brand-700 dark:group-hover:text-brand-500 transition-colors">Soufiane KHATTAB</span>
                     <span class="hidden sm:inline-block text-xs text-slate-600 dark:text-slate-400 ml-2 font-mono" data-i18n="nav_role_tag">Solution & AI Architect</span>
                 </div>
             </a>
@@ -222,7 +222,7 @@
             <!-- Actions -->
             <div class="flex items-center gap-2 sm:gap-3">
                 <!-- Theme Toggle Button -->
-                <button id="theme-toggle" type="button" aria-label="Basculer le thème clair ou sombre" data-i18n-attr="aria-label:nav_toggle_theme_label" class="w-11 h-11 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-all focus:outline-none focus:ring-2 focus:ring-brand-500">
+                <button id="theme-toggle" type="button" aria-label="Basculer le thème clair ou sombre" data-i18n-attr="aria-label:nav_toggle_theme_label" class="w-11 h-11 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-50 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all focus:outline-none focus:ring-2 focus:ring-brand-500">
                     <i id="theme-toggle-dark-icon" class="fas fa-moon hidden text-base" aria-hidden="true"></i>
                     <i id="theme-toggle-light-icon" class="fas fa-sun hidden text-base text-amber-400" aria-hidden="true"></i>
                 </button>
@@ -235,7 +235,7 @@
 
                 <!-- Print CV Button -->
                 <button id="print-btn" type="button" aria-label="Imprimer le CV ou l'enregistrer en PDF" title="Imprimer ou enregistrer en PDF" data-i18n-attr="aria-label:nav_print_title,title:nav_print_title" class="hidden sm:inline-flex items-center gap-2 px-3.5 h-10 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition-all duration-200 active:scale-[0.98] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
-                    <i class="fas fa-file-pdf text-rose-500" aria-hidden="true"></i>
+                    <i class="fas fa-file-pdf text-brand-700 dark:text-brand-400" aria-hidden="true"></i>
                     <span data-i18n="nav_print_btn">Imprimer / PDF</span>
                 </button>
 
@@ -260,7 +260,7 @@
                 <span id="lang-label-mobile">English version (EN)</span>
             </button>
             <button id="print-btn-mobile" type="button" aria-label="Imprimer ou enregistrer en PDF" data-i18n-attr="aria-label:nav_print_title" class="w-full mt-1 flex items-center justify-center gap-2 px-3 py-2.5 min-h-[44px] rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
-                <i class="fas fa-file-pdf text-rose-500" aria-hidden="true"></i> <span data-i18n="nav_print_mobile">Imprimer / Télécharger en PDF</span>
+                <i class="fas fa-file-pdf text-brand-700 dark:text-brand-400" aria-hidden="true"></i> <span data-i18n="nav_print_mobile">Imprimer / Télécharger en PDF</span>
             </button>
         </div>
     </nav>
@@ -293,15 +293,6 @@
                     <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed max-w-[65ch] mx-auto lg:mx-0" data-i18n="hero_bio">
                         Architecte Solution avec plus de 18 ans d'expérience. Spécialisé dans l'accompagnement des grandes entreprises et l'évangélisation des partenaires technologiques. Capacité prouvée à transformer des cas d'usage métiers complexes en architectures évolutives, pérennes et hautement sécurisées (Cloud, IA &amp; LLM/RAG, Microservices, TOGAF).
                     </p>
-
-                    <!-- Key Quick Tags (Unified Neutral Tokens) -->
-                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 pt-1">
-                        <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 text-xs font-medium border border-slate-200 dark:border-slate-800" data-i18n="hero_tag_togaf">TOGAF &amp; Urbanisme SI</span>
-                        <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 text-xs font-medium border border-slate-200 dark:border-slate-800" data-i18n="hero_tag_ai">IA Générative, LLM &amp; RAG</span>
-                        <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 text-xs font-medium border border-slate-200 dark:border-slate-800" data-i18n="hero_tag_cloud">Cloud (AWS, Azure, GCP, IBM)</span>
-                        <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 text-xs font-medium border border-slate-200 dark:border-slate-800" data-i18n="hero_tag_k8s">Kubernetes (CKAD) &amp; DevOps</span>
-                        <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 text-xs font-medium border border-slate-200 dark:border-slate-800" data-i18n="hero_tag_emba">Executive MBA 2025</span>
-                    </div>
 
                     <!-- Direct Contacts & Socials (Anti-Scraping Protected) -->
                     <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
@@ -522,14 +513,14 @@
 
                 <!-- 1. AFD -->
                 <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-brand-500 ring-4 ring-white dark:ring-slate-950"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950"></div>
                     <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 mb-1" data-i18n="exp_afd_status">
+                                <span class="inline-block px-2.5 py-0.5 rounded-md text-xs font-semibold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 mb-1" data-i18n="exp_afd_status">
                                     En poste actuel
                                 </span>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white" data-i18n="exp_afd_role">Architecte SI</h3>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_afd_role">Architecte SI</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">AFD (Agence Française de Développement)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
@@ -566,11 +557,11 @@
 
                 <!-- 2. CMA-CGM & Ceva Logistics -->
                 <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-white dark:ring-slate-950 transition-colors"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
                     <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white" data-i18n="exp_cmacgm_role">IT Solution Architect</h3>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_cmacgm_role">IT Solution Architect</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">CMA-CGM &amp; Ceva Logistics</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
@@ -607,11 +598,11 @@
 
                 <!-- 3. DILA (service-public.fr) -->
                 <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-white dark:ring-slate-950 transition-colors"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
                     <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white" data-i18n="exp_dila_role">Tech Lead / Architecte</h3>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_dila_role">Tech Lead / Architecte</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">DILA (Direction de l'Information Légale et Administrative)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
@@ -648,11 +639,11 @@
 
                 <!-- 4. PwC -->
                 <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-white dark:ring-slate-950 transition-colors"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
                     <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white" data-i18n="exp_pwc_role">Architecte Solution (Digital Factory)</h3>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_pwc_role">Architecte Solution (Digital Factory)</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">PricewaterhouseCoopers (PwC)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
@@ -687,11 +678,11 @@
 
                 <!-- 5. SOFTEAM Group -->
                 <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-white dark:ring-slate-950 transition-colors"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
                     <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white" data-i18n="exp_softeam_role">Responsable Innovation / Tech Lead</h3>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_softeam_role">Responsable Innovation / Tech Lead</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">SOFTEAM Group (Lab Innovation IA &amp; RPA)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
@@ -728,10 +719,10 @@
 
                 <!-- Accessible Accordion Toggle for Earlier Career (2008-2017) -->
                 <div class="relative no-print">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-4 w-4 h-4 rounded-full bg-brand-500/20 border-2 border-brand-500 ring-4 ring-white dark:ring-slate-950"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-4 w-4 h-4 rounded-full bg-brand-500/20 border-2 border-brand-500 ring-4 ring-slate-50 dark:ring-slate-950"></div>
                     <button id="toggle-earlier-exp" type="button" aria-expanded="false" aria-controls="earlier-experiences" class="w-full bg-slate-100/50 dark:bg-slate-900/50 rounded-xl p-4 sm:p-5 border border-dashed border-slate-300 dark:border-slate-700 hover:border-brand-500 dark:hover:border-brand-500 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-left transition-all group focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
                         <div class="space-y-1">
-                            <span id="toggle-earlier-exp-label" class="inline-flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-white group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors" data-i18n="exp_earlier_show">
+                            <span id="toggle-earlier-exp-label" class="inline-flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors" data-i18n="exp_earlier_show">
                                 Voir le parcours antérieur (2008-2017, 8 missions)
                             </span>
                             <span class="block text-xs text-slate-600 dark:text-slate-400 font-medium" data-i18n="exp_earlier_summary">
@@ -749,11 +740,11 @@
 
                 <!-- 6. CA-CIB -->
                 <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-white dark:ring-slate-950 transition-colors"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
                     <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white" data-i18n="exp_cacib_role">Architecte Applicatif &amp; Expert Technique</h3>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_cacib_role">Architecte Applicatif &amp; Expert Technique</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">Crédit Agricole CIB (CA-CIB)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
@@ -788,11 +779,11 @@
 
                 <!-- 7. ASP -->
                 <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-white dark:ring-slate-950 transition-colors"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
                     <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white" data-i18n="exp_asp_role">Expert Technique</h3>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_asp_role">Expert Technique</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">ASP (Agence de Services et de Paiement)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
@@ -817,11 +808,11 @@
 
                 <!-- 8. ERDF -->
                 <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-white dark:ring-slate-950 transition-colors"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
                     <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white" data-i18n="exp_erdf_role">Expert Technique &amp; SCRUM Master</h3>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_erdf_role">Expert Technique &amp; SCRUM Master</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">ERDF (Enedis)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
@@ -845,11 +836,11 @@
 
                 <!-- 9. Oceane Consulting -->
                 <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-white dark:ring-slate-950 transition-colors"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
                     <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white" data-i18n="exp_oceane_role">Expert Technique</h3>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_oceane_role">Expert Technique</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">Oceane Consulting (Projets Internes &amp; Clients)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
@@ -873,11 +864,11 @@
 
                 <!-- 10. LCH.Clearnet -->
                 <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-white dark:ring-slate-950 transition-colors"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
                     <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white" data-i18n="exp_lch_role">Expert Technique &amp; SCRUM Master</h3>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_lch_role">Expert Technique &amp; SCRUM Master</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">LCH.Clearnet</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
@@ -901,11 +892,11 @@
 
                 <!-- 11. Atos Worldline -->
                 <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-white dark:ring-slate-950 transition-colors"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
                     <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white" data-i18n="exp_worldline_role">Expert Technique</h3>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_worldline_role">Expert Technique</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">Atos Worldline</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
@@ -929,11 +920,11 @@
 
                 <!-- 12. Resocom -->
                 <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-white dark:ring-slate-950 transition-colors"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
                     <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white" data-i18n="exp_resocom_role">Ingénieur d'études Java/JEE</h3>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_resocom_role">Ingénieur d'études Java/JEE</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">Resocom</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
@@ -957,11 +948,11 @@
 
                 <!-- 13. GDF SUEZ & GRDF -->
                 <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-white dark:ring-slate-950 transition-colors"></div>
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
                     <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white" data-i18n="exp_grdf_role">Ingénieur d'études Java/JEE &amp; Responsable d'Application</h3>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_grdf_role">Ingénieur d'études Java/JEE &amp; Responsable d'Application</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">GDF SUEZ &amp; GRDF (Capgemini)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
@@ -1008,10 +999,10 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
                                 <i class="fas fa-sitemap" aria-hidden="true"></i>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-full font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700 uppercase tracking-wider" data-i18n="cert_status_in_progress">En cours</span>
+                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700" data-i18n="cert_status_in_progress">En cours</span>
                         </div>
                         <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-white group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">TOGAF Standard</h3>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">TOGAF Standard</h3>
                             <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">The Open Group Architecture Framework</p>
                         </div>
                     </div>
@@ -1031,10 +1022,10 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
                                 <i class="fab fa-docker" aria-hidden="true"></i>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-full font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2023</span>
+                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2023</span>
                         </div>
                         <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-white group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">CKAD</h3>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">CKAD</h3>
                             <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Certified Kubernetes Application Developer</p>
                         </div>
                     </div>
@@ -1057,10 +1048,10 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
                                 <i class="fab fa-microsoft" aria-hidden="true"></i>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-full font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2020</span>
+                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2020</span>
                         </div>
                         <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-white group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">Azure AI Engineer</h3>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">Azure AI Engineer</h3>
                             <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Microsoft Certified: Azure AI Engineer Associate</p>
                         </div>
                     </div>
@@ -1083,10 +1074,10 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
                                 <i class="fas fa-robot" aria-hidden="true"></i>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-full font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2018</span>
+                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2018</span>
                         </div>
                         <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-white group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">Advanced RPA</h3>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">Advanced RPA</h3>
                             <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Certified Advanced RPA Professional</p>
                         </div>
                     </div>
@@ -1109,10 +1100,10 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
                                 <i class="fas fa-cloud" aria-hidden="true"></i>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-full font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2017</span>
+                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2017</span>
                         </div>
                         <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-white group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">IBM Cloud Platform</h3>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">IBM Cloud Platform</h3>
                             <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Certified Application Developer - Cloud Platform V2</p>
                         </div>
                     </div>
@@ -1135,10 +1126,10 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
                                 <i class="fas fa-brain" aria-hidden="true"></i>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-full font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2017</span>
+                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2017</span>
                         </div>
                         <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-white group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">IBM Watson V3</h3>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">IBM Watson V3</h3>
                             <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Certified Application Developer - Watson V3</p>
                         </div>
                     </div>
@@ -1161,10 +1152,10 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
                                 <i class="fas fa-vial-circle-check" aria-hidden="true"></i>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-full font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2016</span>
+                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2016</span>
                         </div>
                         <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-white group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">Jenkins Engineer</h3>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">Jenkins Engineer</h3>
                             <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Certified Jenkins Engineer</p>
                         </div>
                     </div>
@@ -1187,10 +1178,10 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
                                 <i class="fas fa-person-running" aria-hidden="true"></i>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-full font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2016</span>
+                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2016</span>
                         </div>
                         <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-white group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">Scrum Master</h3>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">Scrum Master</h3>
                             <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Certified ScrumMaster (CSM)</p>
                         </div>
                     </div>
@@ -1216,8 +1207,8 @@
                     </div>
                     <div>
                         <div class="flex flex-wrap items-center gap-2 mb-1">
-                            <h3 class="text-base font-bold text-slate-900 dark:text-white" data-i18n="cert_orias_title">Conseiller en Gestion de Patrimoine (CGP)</h3>
-                            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25" data-i18n="cert_orias_badge">
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="cert_orias_title">Conseiller en Gestion de Patrimoine (CGP)</h3>
+                            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25" data-i18n="cert_orias_badge">
                                 Activité exercée à titre accessoire
                             </span>
                         </div>
@@ -1366,7 +1357,7 @@
                 <div class="flex flex-wrap items-center gap-3 shrink-0">
                     <a href="#" class="protected-contact-email inline-flex items-center gap-2.5 px-6 py-3 min-h-[44px] rounded-xl bg-brand-700 hover:bg-brand-800 text-slate-50 font-semibold text-sm shadow-sm transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" title="Envoyer un email" data-i18n-attr="title:contact_email_title">
                         <i class="fas fa-envelope text-slate-50" aria-hidden="true"></i>
-                        <span class="text-slate-50" data-i18n="contact_btn_send">Envoyer un message</span>
+                        <span class="text-slate-50" data-i18n="contact_btn_send">Envoyer un email</span>
                     </a>
                     <a href="#" class="protected-contact-phone inline-flex items-center gap-2.5 px-5 py-3 min-h-[44px] rounded-xl bg-slate-100 dark:bg-slate-900 hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-100 font-semibold text-sm border border-slate-200 dark:border-slate-800 transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" title="Appeler par téléphone" data-i18n-attr="title:contact_phone_title">
                         <i class="fas fa-phone text-brand-700 dark:text-brand-400" aria-hidden="true"></i>

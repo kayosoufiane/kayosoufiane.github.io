@@ -249,7 +249,7 @@
             // Contact Section
             contact_title: "Échangeons sur vos projets & architectures",
             contact_desc: "Disponible pour des missions de conseil, direction d'architecture SI, intégration de l'Intelligence Artificielle ou conférences techniques.",
-            contact_btn_send: "Envoyer un message",
+            contact_btn_send: "Envoyer un email",
             contact_btn_phone: "Téléphone",
             contact_location: "Localisation : Paris, Île-de-France • Déplacements & Télétravail acceptés",
 
@@ -501,7 +501,7 @@
             // Contact Section
             contact_title: "Let's discuss your projects & architectures",
             contact_desc: "Available for consulting missions, Enterprise Architecture leadership, Generative AI integration, and technical speaking.",
-            contact_btn_send: "Send a message",
+            contact_btn_send: "Send an email",
             contact_btn_phone: "Phone",
             contact_location: "Location: Paris, France • Remote & On-site consulting",
 
