@@ -6,8 +6,8 @@
 (function () {
     'use strict';
 
-    var ACTIVE_FILTER_CLASSES = 'skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-brand-700 hover:bg-brand-800 text-slate-50 transition-all duration-200 active:scale-[0.98] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500';
-    var INACTIVE_FILTER_CLASSES = 'skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300/80 dark:hover:bg-slate-700 transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500';
+    var ACTIVE_FILTER_CLASSES = 'skill-filter-btn pb-2.5 sm:pb-3 min-h-[40px] border-b-2 border-brand-700 dark:border-brand-400 text-brand-700 dark:text-brand-400 font-bold text-[11px] sm:text-xs whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-t';
+    var INACTIVE_FILTER_CLASSES = 'skill-filter-btn pb-2.5 sm:pb-3 min-h-[40px] border-b-2 border-transparent text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 font-medium text-[11px] sm:text-xs whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-t';
 
     function prefersReducedMotion() {
         return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -145,6 +145,26 @@
         });
     }
 
+    function initExperienceAccordions() {
+        var buttons = document.querySelectorAll('.exp-accordion-btn');
+        if (!buttons.length) return;
+
+        buttons.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var targetId = btn.getAttribute('aria-controls');
+                var panel = targetId ? document.getElementById(targetId) : null;
+                if (!panel) return;
+                var willExpand = panel.classList.contains('hidden');
+                panel.classList.toggle('hidden', !willExpand);
+                btn.setAttribute('aria-expanded', String(willExpand));
+                var icon = btn.querySelector('.exp-accordion-icon');
+                if (icon) {
+                    icon.classList.toggle('rotate-180', willExpand);
+                }
+            });
+        });
+    }
+
     function initEarlierExperiencesAccordion() {
         var toggleBtn = document.getElementById('toggle-earlier-exp');
         var panel = document.getElementById('earlier-experiences');
@@ -222,6 +242,7 @@
         initScrollSpy();
         initSectionReveal();
         initSkillFilters();
+        initExperienceAccordions();
         initEarlierExperiencesAccordion();
         initActions();
         initProtectedContacts();

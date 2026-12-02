@@ -7,7 +7,7 @@
     <title>Soufiane KHATTAB | Architecte Solution & IA | Portfolio & CV</title>
     
     <!-- Security Hardening: Strict Content Security Policy & Safe Metadata -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'self'; form-action 'none';">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'self'; form-action 'none';">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
 
@@ -176,9 +176,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 
-    <!-- FontAwesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
     <!-- Compiled Static Tailwind CSS -->
     <link rel="stylesheet" href="assets/css/styles.css">
 
@@ -197,11 +194,8 @@
     <nav aria-label="Navigation principale" data-i18n-attr="aria-label:nav_aria_label" class="sticky top-0 z-50 bg-slate-50/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-colors duration-200">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             <a href="#" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-lg p-1" aria-label="Accueil - Soufiane KHATTAB" data-i18n-attr="aria-label:nav_home_label">
-                <div class="w-10 h-10 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 group-hover:border-brand-500 transition-colors shrink-0">
-                    <picture>
-                        <source srcset="assets/images/image.webp" type="image/webp">
-                        <img src="assets/images/image.png" alt="Soufiane KHATTAB" width="40" height="40" class="w-full h-full object-cover">
-                    </picture>
+                <div class="w-10 h-10 rounded-xl bg-brand-700 group-hover:bg-brand-800 text-slate-50 font-extrabold text-sm tracking-tight flex items-center justify-center transition-colors shrink-0 shadow-sm" aria-hidden="true">
+                    SK
                 </div>
                 <div>
                     <span class="font-bold text-slate-900 dark:text-slate-50 tracking-tight text-lg group-hover:text-brand-700 dark:group-hover:text-brand-500 transition-colors">Soufiane KHATTAB</span>
@@ -223,25 +217,25 @@
             <div class="flex items-center gap-2 sm:gap-3">
                 <!-- Theme Toggle Button -->
                 <button id="theme-toggle" type="button" aria-label="Basculer le thème clair ou sombre" data-i18n-attr="aria-label:nav_toggle_theme_label" class="w-11 h-11 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-50 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all focus:outline-none focus:ring-2 focus:ring-brand-500">
-                    <i id="theme-toggle-dark-icon" class="fas fa-moon hidden text-base" aria-hidden="true"></i>
-                    <i id="theme-toggle-light-icon" class="fas fa-sun hidden text-base text-amber-400" aria-hidden="true"></i>
+                    <svg id="theme-toggle-dark-icon" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <svg id="theme-toggle-light-icon" class="w-4 h-4 hidden text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
                 </button>
 
                 <!-- Language Toggle Button (FR / EN) -->
                 <button id="lang-toggle" type="button" aria-label="Passer en anglais / Switch to English" title="Passer en anglais (Switch to English)" class="inline-flex items-center gap-1.5 px-3 h-11 sm:h-10 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition-all duration-200 active:scale-[0.98] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
-                    <i class="fas fa-globe text-brand-500 text-sm" aria-hidden="true"></i>
+                    <svg class="w-3.5 h-3.5 text-brand-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
                     <span id="lang-label">EN</span>
                 </button>
 
                 <!-- Print CV Button -->
                 <button id="print-btn" type="button" aria-label="Imprimer le CV ou l'enregistrer en PDF" title="Imprimer ou enregistrer en PDF" data-i18n-attr="aria-label:nav_print_title,title:nav_print_title" class="hidden sm:inline-flex items-center gap-2 px-3.5 h-10 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition-all duration-200 active:scale-[0.98] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
-                    <i class="fas fa-file-pdf text-brand-700 dark:text-brand-400" aria-hidden="true"></i>
+                    <svg class="w-3.5 h-3.5 text-brand-700 dark:text-brand-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
                     <span data-i18n="nav_print_btn">Imprimer / PDF</span>
                 </button>
 
                 <!-- Mobile menu toggle -->
                 <button id="mobile-menu-btn" type="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="mobile-menu" data-i18n-attr="aria-label:nav_mobile_btn_label" class="md:hidden w-11 h-11 flex items-center justify-center rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500">
-                    <i class="fas fa-bars text-lg" aria-hidden="true"></i>
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
                 </button>
             </div>
         </div>
@@ -256,11 +250,11 @@
             <a href="#contact" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="nav_contact">Contact</a>
             <!-- Mobile Language Switcher Button -->
             <button id="lang-toggle-mobile" type="button" aria-label="Passer en anglais / Switch to English" class="w-full mt-2 flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
-                <i class="fas fa-globe text-brand-500 text-sm" aria-hidden="true"></i>
+                <svg class="w-3.5 h-3.5 text-brand-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
                 <span id="lang-label-mobile">English version (EN)</span>
             </button>
             <button id="print-btn-mobile" type="button" aria-label="Imprimer ou enregistrer en PDF" data-i18n-attr="aria-label:nav_print_title" class="w-full mt-1 flex items-center justify-center gap-2 px-3 py-2.5 min-h-[44px] rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
-                <i class="fas fa-file-pdf text-brand-700 dark:text-brand-400" aria-hidden="true"></i> <span data-i18n="nav_print_mobile">Imprimer / Télécharger en PDF</span>
+                <svg class="w-3.5 h-3.5 text-brand-700 dark:text-brand-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> <span data-i18n="nav_print_mobile">Imprimer / Télécharger en PDF</span>
             </button>
         </div>
     </nav>
@@ -294,21 +288,29 @@
                         Architecte Solution avec plus de 18 ans d'expérience. Spécialisé dans l'accompagnement des grandes entreprises et l'évangélisation des partenaires technologiques. Capacité prouvée à transformer des cas d'usage métiers complexes en architectures évolutives, pérennes et hautement sécurisées (Cloud, IA &amp; LLM/RAG, Microservices, TOGAF).
                     </p>
 
+                    <!-- Verified Strengths Pill Strip -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 pt-0.5">
+                        <span class="px-3 py-1 rounded-md bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-800 dark:text-slate-200" data-i18n="hero_strength_k8s">Kubernetes (CKAD)</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-800 dark:text-slate-200" data-i18n="hero_strength_ai">Azure AI Engineer</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-800 dark:text-slate-200" data-i18n="hero_strength_togaf">TOGAF &amp; Microservices</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-800 dark:text-slate-200" data-i18n="hero_strength_emba">Executive MBA 2025</span>
+                    </div>
+
                     <!-- Direct Contacts & Socials (Anti-Scraping Protected) -->
                     <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
                         <a href="#" class="protected-contact-email inline-flex items-center gap-2 px-5 py-2.5 min-h-[44px] rounded-xl bg-brand-700 hover:bg-brand-800 text-slate-50 font-semibold text-xs sm:text-sm shadow-sm transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" title="Envoyer un email" aria-label="Envoyer un email" data-i18n-attr="title:contact_email_title,aria-label:contact_email_title">
-                            <i class="fas fa-envelope text-slate-50" aria-hidden="true"></i>
+                            <svg class="w-4 h-4 shrink-0 text-slate-50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
                             <span class="contact-email-text text-slate-50">Contact email</span>
                         </a>
                         <a href="#" class="protected-contact-phone inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] rounded-xl bg-slate-100 dark:bg-slate-900 hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 font-medium text-xs sm:text-sm border border-slate-200 dark:border-slate-800 transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" title="Appeler par téléphone" aria-label="Appeler par téléphone" data-i18n-attr="title:contact_phone_title,aria-label:contact_phone_title">
-                            <i class="fas fa-phone text-brand-700 dark:text-brand-400" aria-hidden="true"></i>
+                            <svg class="w-4 h-4 shrink-0 text-brand-700 dark:text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                             <span class="contact-phone-text">Téléphone</span>
                         </a>
                         <a href="https://www.linkedin.com/in/soufiane-khattab/" target="_blank" rel="noopener noreferrer" class="w-11 h-11 sm:w-10 sm:h-10 rounded-xl bg-slate-100 hover:bg-brand-700 text-slate-700 hover:text-slate-50 dark:bg-slate-900 dark:hover:bg-brand-700 dark:text-slate-300 dark:hover:text-slate-50 border border-slate-200 dark:border-slate-800 flex items-center justify-center transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" title="Profil LinkedIn de Soufiane KHATTAB" aria-label="Profil LinkedIn de Soufiane KHATTAB" data-i18n-attr="title:social_linkedin_label,aria-label:social_linkedin_label">
-                            <i class="fab fa-linkedin-in text-base" aria-hidden="true"></i>
+                            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
                         </a>
                         <a href="https://github.com/kayosoufiane" target="_blank" rel="noopener noreferrer" class="w-11 h-11 sm:w-10 sm:h-10 rounded-xl bg-slate-100 hover:bg-slate-900 text-slate-700 hover:text-slate-50 dark:bg-slate-900 dark:hover:bg-slate-100 dark:text-slate-300 dark:hover:text-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" title="Profil GitHub de Soufiane KHATTAB" aria-label="Profil GitHub de Soufiane KHATTAB" data-i18n-attr="title:social_github_label,aria-label:social_github_label">
-                            <i class="fab fa-github text-base" aria-hidden="true"></i>
+                            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
                         </a>
                     </div>
                 </div>
@@ -324,31 +326,35 @@
                 </div>
             </div>
 
-            <!-- Hairline Key Figures Strip (No card containers) -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 py-6 border-t border-b border-slate-200 dark:border-slate-800">
-                <div>
+            <!-- Divided Key Figures Strip with Concrete CV Proof -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 sm:gap-6 lg:gap-0 sm:py-6 lg:py-0 border-t border-b border-slate-200 dark:border-slate-800 divide-y sm:divide-y-0 lg:divide-x divide-slate-200 dark:divide-slate-800">
+                <div class="py-5 sm:py-0 lg:py-5 lg:pr-5 space-y-1.5">
+                    <div class="text-xs font-semibold text-brand-700 dark:text-brand-400" data-i18n="hero_metric_exp_label">Années d'Expérience</div>
                     <div class="text-2xl sm:text-3xl font-extrabold font-mono tabular-nums text-slate-900 dark:text-slate-50">18+</div>
-                    <div class="text-xs text-slate-600 dark:text-slate-400 font-medium mt-1" data-i18n="hero_metric_exp_label">Années d'Expérience</div>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="hero_metric_exp_proof">Conception SI, Cloud &amp; architectures critiques en production.</p>
                 </div>
-                <div>
+                <div class="py-5 sm:py-0 lg:py-5 lg:px-5 space-y-1.5">
+                    <div class="text-xs font-semibold text-brand-700 dark:text-brand-400" data-i18n="hero_metric_clients_label">Missions &amp; Grands Comptes</div>
                     <div class="text-2xl sm:text-3xl font-extrabold font-mono tabular-nums text-slate-900 dark:text-slate-50">13+</div>
-                    <div class="text-xs text-slate-600 dark:text-slate-400 font-medium mt-1" data-i18n="hero_metric_clients_label">Missions &amp; Grands Comptes</div>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="hero_metric_clients_proof">AFD, CMA CGM, PwC, DILA, CACIB, Enedis.</p>
                 </div>
-                <div>
+                <div class="py-5 sm:py-0 lg:py-5 lg:px-5 space-y-1.5">
+                    <div class="text-xs font-semibold text-brand-700 dark:text-brand-400" data-i18n="hero_metric_certs_label">Certifications Clés</div>
                     <div class="text-2xl sm:text-3xl font-extrabold font-mono tabular-nums text-slate-900 dark:text-slate-50">8+</div>
-                    <div class="text-xs text-slate-600 dark:text-slate-400 font-medium mt-1" data-i18n="hero_metric_certs_label">Certifications Clés</div>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="hero_metric_certs_proof">CKAD, Azure AI, Jenkins Engineer, CSM, IBM Cloud.</p>
                 </div>
-                <div>
-                    <div class="text-2xl sm:text-3xl font-extrabold font-mono tabular-nums text-brand-700 dark:text-brand-400">360°</div>
-                    <div class="text-xs text-slate-600 dark:text-slate-400 font-medium mt-1" data-i18n="hero_metric_vision_label">Vision SI &amp; Stratégie Métier</div>
+                <div class="py-5 sm:py-0 lg:py-5 lg:pl-5 space-y-1.5">
+                    <div class="text-xs font-semibold text-brand-700 dark:text-brand-400" data-i18n="hero_metric_vision_label">Vision SI &amp; Stratégie Métier</div>
+                    <div class="text-2xl sm:text-3xl font-extrabold font-mono tabular-nums text-slate-900 dark:text-slate-50">360°</div>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="hero_metric_vision_proof">Urbanisme COMARCH, gouvernance et Executive MBA.</p>
                 </div>
             </div>
         </section>
 
-        <!-- DOMAINE DE COMPÉTENCES (2-Column Architectural Index) -->
+        <!-- DOMAINE DE COMPÉTENCES (3x2 Accent-Bar Architectural Index + Underline Tabs) -->
         <section id="competences" class="space-y-8 reveal-section">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
-                <div class="space-y-1.5">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-0">
+                <div class="space-y-1.5 pb-1 md:pb-4">
                     <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-50 tracking-tight" data-i18n="skills_section_title">
                         Domaines de Compétences
                     </h2>
@@ -357,148 +363,119 @@
                     </p>
                 </div>
 
-                <!-- Skill Filter Buttons -->
-                <div class="flex flex-wrap gap-2 no-print" id="skills-filter-container" role="group" aria-label="Filtrer par domaine de compétences">
-                    <button type="button" aria-pressed="true" class="skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-brand-700 text-slate-50 transition-all duration-200 active:scale-[0.98] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" data-category="all" data-i18n="skills_filter_all">Tous</button>
-                    <button type="button" aria-pressed="false" class="skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300/80 dark:hover:bg-slate-700 transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" data-category="ai" data-i18n="skills_filter_ai">IA &amp; Data</button>
-                    <button type="button" aria-pressed="false" class="skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300/80 dark:hover:bg-slate-700 transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" data-category="cloud" data-i18n="skills_filter_cloud">Cloud &amp; DevOps</button>
-                    <button type="button" aria-pressed="false" class="skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300/80 dark:hover:bg-slate-700 transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" data-category="arch" data-i18n="skills_filter_arch">Architecture</button>
-                    <button type="button" aria-pressed="false" class="skill-filter-btn px-3.5 py-2 sm:py-1.5 min-h-[40px] sm:min-h-[36px] text-xs font-semibold rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300/80 dark:hover:bg-slate-700 transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" data-category="dev" data-i18n="skills_filter_dev">Backend &amp; Dev</button>
+                <!-- Skill Filter Underline Tabs -->
+                <div class="flex flex-wrap sm:flex-nowrap items-center gap-3 sm:gap-6 no-print -mb-px" id="skills-filter-container" role="group" aria-label="Filtrer par domaine de compétences">
+                    <button type="button" aria-pressed="true" class="skill-filter-btn pb-2.5 sm:pb-3 min-h-[40px] border-b-2 border-brand-700 dark:border-brand-400 text-brand-700 dark:text-brand-400 font-bold text-[11px] sm:text-xs whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-t" data-category="all" data-i18n="skills_filter_all">Tous</button>
+                    <button type="button" aria-pressed="false" class="skill-filter-btn pb-2.5 sm:pb-3 min-h-[40px] border-b-2 border-transparent text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 font-medium text-[11px] sm:text-xs whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-t" data-category="ai" data-i18n="skills_filter_ai">IA &amp; Data</button>
+                    <button type="button" aria-pressed="false" class="skill-filter-btn pb-2.5 sm:pb-3 min-h-[40px] border-b-2 border-transparent text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 font-medium text-[11px] sm:text-xs whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-t" data-category="cloud" data-i18n="skills_filter_cloud">Cloud &amp; DevOps</button>
+                    <button type="button" aria-pressed="false" class="skill-filter-btn pb-2.5 sm:pb-3 min-h-[40px] border-b-2 border-transparent text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 font-medium text-[11px] sm:text-xs whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-t" data-category="arch" data-i18n="skills_filter_arch">Architecture</button>
+                    <button type="button" aria-pressed="false" class="skill-filter-btn pb-2.5 sm:pb-3 min-h-[40px] border-b-2 border-transparent text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 font-medium text-[11px] sm:text-xs whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-t" data-category="dev" data-i18n="skills_filter_dev">Backend &amp; Dev</button>
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8" id="skills-grid">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-8" id="skills-grid">
 
                 <!-- 1: IA, LLM & Data -->
-                <div class="skill-card border-t border-slate-200 dark:border-slate-800 pt-5 space-y-3" data-cat="ai">
-                    <div class="flex items-center gap-2.5">
-                        <i class="fas fa-brain text-brand-700 dark:text-brand-400 text-base" aria-hidden="true"></i>
+                <div class="skill-card pt-4 border-t border-slate-200 dark:border-slate-800 space-y-3" data-cat="ai">
+                    <div class="text-brand-700 dark:text-brand-400">
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"/></svg>
+                    </div>
+                    <div class="border-l-2 border-brand-700 dark:border-brand-400 pl-3">
                         <h3 class="text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="skill_ai_title">IA Générative, LLM &amp; Data</h3>
                     </div>
-                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-[55ch]" data-i18n="skill_ai_desc">
+                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="skill_ai_desc">
                         Conception et déploiement de solutions d'IA appliquées aux cas d'usage métiers critiques.
                     </p>
-                    <div class="flex flex-wrap gap-1.5 pt-1">
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">LLM &amp; RAG</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">NLP (NER, Rule-Based)</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Python &amp; TensorFlow</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Machine Learning</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">IBM Watson Suite</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Watson Discovery &amp; NLU</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Tesseract OCR</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Hadoop &amp; Spark</span>
-                    </div>
+                    <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed pt-0.5">
+                        <strong class="font-semibold text-slate-900 dark:text-slate-100">LLM &amp; RAG · IBM Watson Suite</strong> · NLP (NER, Rule-Based) · Python &amp; TensorFlow · Machine Learning · Watson Discovery &amp; NLU · Tesseract OCR · Hadoop &amp; Spark
+                    </p>
                 </div>
 
                 <!-- 2: Cloud & DevOps -->
-                <div class="skill-card border-t border-slate-200 dark:border-slate-800 pt-5 space-y-3" data-cat="cloud">
-                    <div class="flex items-center gap-2.5">
-                        <i class="fas fa-cloud-arrow-up text-brand-700 dark:text-brand-400 text-base" aria-hidden="true"></i>
+                <div class="skill-card pt-4 border-t border-slate-200 dark:border-slate-800 space-y-3" data-cat="cloud">
+                    <div class="text-brand-700 dark:text-brand-400">
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+                    </div>
+                    <div class="border-l-2 border-brand-700 dark:border-brand-400 pl-3">
                         <h3 class="text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="skill_cloud_title">Cloud, Conteneurs &amp; DevOps</h3>
                     </div>
-                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-[55ch]" data-i18n="skill_cloud_desc">
+                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="skill_cloud_desc">
                         Infrastructures résilientes, automatisation CI/CD et orchestration de conteneurs.
                     </p>
-                    <div class="flex flex-wrap gap-1.5 pt-1">
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Kubernetes (CKAD)</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Docker</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">AWS S3 / Cloud</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Microsoft Azure</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">IBM Cloud &amp; GCP</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Terraform &amp; Ansible</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Jenkins (Certified)</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">GitLab &amp; GitHub</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">SonarQube</span>
-                    </div>
+                    <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed pt-0.5">
+                        <strong class="font-semibold text-slate-900 dark:text-slate-100">Kubernetes (CKAD) · Jenkins (Certified)</strong> · Docker · AWS S3 / Cloud · Microsoft Azure · IBM Cloud &amp; GCP · Terraform &amp; Ansible · GitLab &amp; GitHub · SonarQube
+                    </p>
                 </div>
 
                 <!-- 3: Architecture & Gouvernance -->
-                <div class="skill-card border-t border-slate-200 dark:border-slate-800 pt-5 space-y-3" data-cat="arch">
-                    <div class="flex items-center gap-2.5">
-                        <i class="fas fa-sitemap text-brand-700 dark:text-brand-400 text-base" aria-hidden="true"></i>
+                <div class="skill-card pt-4 border-t border-slate-200 dark:border-slate-800 space-y-3" data-cat="arch">
+                    <div class="text-brand-700 dark:text-brand-400">
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="3" width="6" height="4" rx="1"/><rect x="3" y="17" width="5" height="4" rx="1"/><rect x="9.5" y="17" width="5" height="4" rx="1"/><rect x="16" y="17" width="5" height="4" rx="1"/><path d="M12 7v5M5.5 17v-3h13v3M12 12v5"/></svg>
+                    </div>
+                    <div class="border-l-2 border-brand-700 dark:border-brand-400 pl-3">
                         <h3 class="text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="skill_arch_title">Architecture &amp; Gouvernance SI</h3>
                     </div>
-                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-[55ch]" data-i18n="skill_arch_desc">
+                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="skill_arch_desc">
                         Cadres d'entreprise, alignement stratégique, urbanisation et sécurité des systèmes.
                     </p>
-                    <div class="flex flex-wrap gap-1.5 pt-1">
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">TOGAF (The Open Group)</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800" data-i18n="skill_tag_urbanisation">Urbanisation des SI</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Microservices &amp; SOA</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">API REST &amp; Management (Gravitee)</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">SSO, SAML 2.0, OAuth2</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800" data-i18n="skill_tag_presales">Pre-sales &amp; Advisory</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800" data-i18n="skill_tag_gtm">Stratégie Go-To-Market</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800" data-i18n="skill_tag_change_mgmt">Gestion du Changement</span>
-                    </div>
+                    <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed pt-0.5">
+                        <strong class="font-semibold text-slate-900 dark:text-slate-100">TOGAF (The Open Group) · Microservices &amp; SOA</strong> · <span data-i18n="skill_tag_urbanisation">Urbanisation des SI</span> · API REST &amp; Management (Gravitee) · SSO, SAML 2.0, OAuth2 · <span data-i18n="skill_tag_presales">Pre-sales &amp; Advisory</span> · <span data-i18n="skill_tag_gtm">Stratégie Go-To-Market</span> · <span data-i18n="skill_tag_change_mgmt">Gestion du Changement</span>
+                    </p>
                 </div>
 
                 <!-- 4: Backend & Génie Logiciel -->
-                <div class="skill-card border-t border-slate-200 dark:border-slate-800 pt-5 space-y-3" data-cat="dev">
-                    <div class="flex items-center gap-2.5">
-                        <i class="fas fa-code text-brand-700 dark:text-brand-400 text-base" aria-hidden="true"></i>
+                <div class="skill-card pt-4 border-t border-slate-200 dark:border-slate-800 space-y-3" data-cat="dev">
+                    <div class="text-brand-700 dark:text-brand-400">
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    </div>
+                    <div class="border-l-2 border-brand-700 dark:border-brand-400 pl-3">
                         <h3 class="text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="skill_dev_title">Backend &amp; Génie Logiciel</h3>
                     </div>
-                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-[55ch]" data-i18n="skill_dev_desc">
+                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="skill_dev_desc">
                         Développement d'applications robustes, scalables, modulaires et testées.
                     </p>
-                    <div class="flex flex-wrap gap-1.5 pt-1">
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Java / Java EE</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Spring &amp; Spring Boot</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Node.js</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Groovy / Grails</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Simplicité (Low-Code)</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Tomcat &amp; JBoss EAP</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Nginx &amp; Varnish</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">JUnit, Mockito &amp; Selenium</span>
-                    </div>
+                    <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed pt-0.5">
+                        <strong class="font-semibold text-slate-900 dark:text-slate-100">Java / Java EE · Spring &amp; Spring Boot</strong> · Node.js · Groovy / Grails · Simplicité (Low-Code) · Tomcat &amp; JBoss EAP · Nginx &amp; Varnish · JUnit, Mockito &amp; Selenium
+                    </p>
                 </div>
 
                 <!-- 5: Bases de Données & Données -->
-                <div class="skill-card border-t border-slate-200 dark:border-slate-800 pt-5 space-y-3" data-cat="ai">
-                    <div class="flex items-center gap-2.5">
-                        <i class="fas fa-database text-brand-700 dark:text-brand-400 text-base" aria-hidden="true"></i>
+                <div class="skill-card pt-4 border-t border-slate-200 dark:border-slate-800 space-y-3" data-cat="ai">
+                    <div class="text-brand-700 dark:text-brand-400">
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                    </div>
+                    <div class="border-l-2 border-brand-700 dark:border-brand-400 pl-3">
                         <h3 class="text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="skill_db_title">Bases de Données &amp; Flux</h3>
                     </div>
-                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-[55ch]" data-i18n="skill_db_desc">
+                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="skill_db_desc">
                         Modélisation, persistance distribuée, streaming d'événements et analytique.
                     </p>
-                    <div class="flex flex-wrap gap-1.5 pt-1">
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">PostgreSQL</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Kafka &amp; JMS</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Elasticsearch &amp; Kibana</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Snowflake &amp; Incorta</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Oracle DB &amp; PL/SQL</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Cassandra &amp; Redis</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">SQL Server &amp; MySQL</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Cloudant NoSQL</span>
-                    </div>
+                    <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed pt-0.5">
+                        <strong class="font-semibold text-slate-900 dark:text-slate-100">Kafka &amp; JMS · Snowflake &amp; Incorta</strong> · PostgreSQL · Elasticsearch &amp; Kibana · Oracle DB &amp; PL/SQL · Cassandra &amp; Redis · SQL Server &amp; MySQL · Cloudant NoSQL
+                    </p>
                 </div>
 
                 <!-- 6: Méthodologies & RPA -->
-                <div class="skill-card border-t border-slate-200 dark:border-slate-800 pt-5 space-y-3" data-cat="arch">
-                    <div class="flex items-center gap-2.5">
-                        <i class="fas fa-gears text-brand-700 dark:text-brand-400 text-base" aria-hidden="true"></i>
+                <div class="skill-card pt-4 border-t border-slate-200 dark:border-slate-800 space-y-3" data-cat="arch">
+                    <div class="text-brand-700 dark:text-brand-400">
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                    </div>
+                    <div class="border-l-2 border-brand-700 dark:border-brand-400 pl-3">
                         <h3 class="text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="skill_methods_title">Méthodes Agiles &amp; RPA</h3>
                     </div>
-                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-[55ch]" data-i18n="skill_methods_desc">
+                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="skill_methods_desc">
                         Pilotage opérationnel, cadrage de projets innovants et automatisation robotisée.
                     </p>
-                    <div class="flex flex-wrap gap-1.5 pt-1">
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Agile &amp; Scrum Master (CSM)</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Design Thinking</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Merise &amp; UML</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">Automation Anywhere (Certified)</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">UiPath RPA</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800" data-i18n="skill_tag_hackathons">Animation Hackathons</span>
-                    </div>
+                    <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed pt-0.5">
+                        <strong class="font-semibold text-slate-900 dark:text-slate-100">Agile &amp; Scrum Master (CSM) · Automation Anywhere (Certified)</strong> · Design Thinking · Merise &amp; UML · UiPath RPA · <span data-i18n="skill_tag_hackathons">Animation Hackathons</span>
+                    </p>
                 </div>
 
             </div>
         </section>
 
-        <!-- EXPÉRIENCES PROFESSIONNELLES -->
-        <section id="experiences" class="space-y-8 reveal-section">
+        <!-- EXPÉRIENCES PROFESSIONNELLES (Featured Active Role + Expandable Accordion List) -->
+        <section id="experiences" class="space-y-6 reveal-section">
             <div class="space-y-1.5 border-b border-slate-200 dark:border-slate-800 pb-4">
                 <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-50 tracking-tight" data-i18n="exp_section_title">
                     Parcours &amp; Expériences Professionnelles
@@ -508,72 +485,72 @@
                 </p>
             </div>
 
-            <!-- Vertical Timeline -->
-            <div class="relative border-l-2 border-slate-200 dark:border-slate-800 ml-4 sm:ml-6 space-y-10 pl-6 sm:pl-8">
-
-                <!-- 1. AFD -->
-                <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950"></div>
-                    <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                            <div>
-                                <span class="inline-block px-2.5 py-0.5 rounded-md text-xs font-semibold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 mb-1" data-i18n="exp_afd_status">
-                                    En poste actuel
-                                </span>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_afd_role">Architecte SI</h3>
-                                <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">AFD (Agence Française de Développement)</p>
-                            </div>
-                            <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
-                                <i class="far fa-calendar-alt mr-1" aria-hidden="true"></i> <span data-i18n="exp_afd_dates">Septembre 2023 - Présent</span>
-                            </div>
-                        </div>
-
-                        <p class="text-xs font-medium text-slate-600 dark:text-slate-400 mb-3 italic" data-i18n="exp_afd_sector">
-                            Secteur : Service public, Banque de développement, Advisory
-                        </p>
-
-                        <div class="text-sm text-slate-600 dark:text-slate-300 space-y-2 mb-4 leading-relaxed">
-                            <p><strong data-i18n="exp_label_context">Contexte :</strong> <span data-i18n="exp_afd_context">En charge de la conception de l'architecture des applications et du choix des composants SI (progiciels, bases de données, développements spécifiques) en conformité avec le cadre technique AFD. Respect du plan d'urbanisme, cohérence des flux inter-applications, intégrité des données et gouvernance de la sécurité.</span></p>
-                            <ul class="list-disc list-inside space-y-1 pl-1 text-slate-600 dark:text-slate-300 text-xs sm:text-sm">
-                                <li data-i18n-html="true" data-i18n="exp_afd_bullet1"><strong>Phase avant-projet :</strong> Études d'opportunité, analyses comparatives de marché, instruction d'études de faisabilité (scénarios cibles et trajectoires) et présentation devant le comité d'architecture (COMARCH).</li>
-                                <li data-i18n-html="true" data-i18n="exp_afd_bullet2"><strong>Phase projet (Intégrateur) :</strong> Coordination de l'ensemble des intervenants techniques DSI, validation de la documentation de MEP et assemblage de la solution.</li>
-                                <li data-i18n-html="true" data-i18n="exp_afd_bullet3"><strong>RUN / Évolutions :</strong> Accompagnement des Responsables d'Applications sur le traitement des obsolescences et mise à jour du référentiel d'architecture.</li>
-                            </ul>
-                        </div>
-
-                        <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-800">
-                            <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">SSO / SAML 2.0</span>
-                            <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Simplicité (LowCode)</span>
-                            <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Gravitee API</span>
-                            <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">PostgreSQL</span>
-                            <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Kafka</span>
-                            <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Elastic / Kibana</span>
-                            <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Grafana</span>
-                            <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">CAST</span>
-                            <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Erwin Evolve</span>
-                        </div>
+            <!-- 1. Featured Active Position: AFD -->
+            <div class="timeline-card bg-slate-100/40 dark:bg-slate-900/60 rounded-xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 space-y-3">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                        <span class="inline-block px-2.5 py-0.5 rounded-md text-xs font-semibold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300" data-i18n="exp_afd_status">
+                            En poste actuel
+                        </span>
+                        <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_afd_role">Architecte SI</h3>
+                        <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">AFD (Agence Française de Développement)</p>
+                    </div>
+                    <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto shrink-0">
+                        <svg class="w-3.5 h-3.5 inline-block mr-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> <span data-i18n="exp_afd_dates">Septembre 2023 - Présent</span>
                     </div>
                 </div>
 
-                <!-- 2. CMA-CGM & Ceva Logistics -->
-                <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
-                    <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                            <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_cmacgm_role">IT Solution Architect</h3>
-                                <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">CMA-CGM &amp; Ceva Logistics</p>
-                            </div>
-                            <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
-                                <i class="far fa-calendar-alt mr-1" aria-hidden="true"></i> <span data-i18n="exp_cmacgm_dates">Août 2022 - Juin 2023</span>
+                <p class="text-xs font-medium text-slate-600 dark:text-slate-400 italic" data-i18n="exp_afd_sector">
+                    Secteur : Service public, Banque de développement, Advisory
+                </p>
+
+                <div class="text-sm text-slate-600 dark:text-slate-300 space-y-2 leading-relaxed">
+                    <p><strong data-i18n="exp_label_context">Contexte :</strong> <span data-i18n="exp_afd_context">En charge de la conception de l'architecture des applications et du choix des composants SI (progiciels, bases de données, développements spécifiques) en conformité avec le cadre technique AFD. Respect du plan d'urbanisme, cohérence des flux inter-applications, intégrité des données et gouvernance de la sécurité.</span></p>
+                    <ul class="list-disc list-inside space-y-1 pl-1 text-slate-600 dark:text-slate-300 text-xs sm:text-sm">
+                        <li data-i18n-html="true" data-i18n="exp_afd_bullet1"><strong>Phase avant-projet :</strong> Études d'opportunité, analyses comparatives de marché, instruction d'études de faisabilité (scénarios cibles et trajectoires) et présentation devant le comité d'architecture (COMARCH).</li>
+                        <li data-i18n-html="true" data-i18n="exp_afd_bullet2"><strong>Phase projet (Intégrateur) :</strong> Coordination de l'ensemble des intervenants techniques DSI, validation de la documentation de MEP et assemblage de la solution.</li>
+                        <li data-i18n-html="true" data-i18n="exp_afd_bullet3"><strong>RUN / Évolutions :</strong> Accompagnement des Responsables d'Applications sur le traitement des obsolescences et mise à jour du référentiel d'architecture.</li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-200/70 dark:border-slate-800">
+                    <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">SSO / SAML 2.0</span>
+                    <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Simplicité (LowCode)</span>
+                    <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Gravitee API</span>
+                    <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">PostgreSQL</span>
+                    <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Kafka</span>
+                    <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Elastic / Kibana</span>
+                    <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Grafana</span>
+                    <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">CAST</span>
+                    <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Erwin Evolve</span>
+                </div>
+            </div>
+
+            <!-- 2-5. Compact Expandable Accordion Missions + Earlier Toggle -->
+            <div class="rounded-xl border border-slate-200 dark:border-slate-800 divide-y divide-slate-200 dark:divide-slate-800 bg-slate-100/20 dark:bg-slate-900/40 overflow-hidden">
+
+                <!-- 2. CMA-CGM -->
+                <div class="timeline-card">
+                    <button type="button" aria-expanded="false" aria-controls="exp-panel-cmacgm" class="exp-accordion-btn w-full px-4 sm:px-5 py-3.5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-left hover:bg-slate-100/60 dark:hover:bg-slate-800/40 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 min-w-0">
+                            <span class="sm:w-52 shrink-0 text-xs font-mono text-slate-600 dark:text-slate-400" data-i18n="exp_cmacgm_dates">Août 2022 - Juin 2023</span>
+                            <div class="flex flex-wrap items-baseline gap-x-2 min-w-0">
+                                <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_cmacgm_role">IT Solution Architect</h3>
+                                <span class="text-xs sm:text-sm font-semibold text-brand-700 dark:text-brand-400">CMA-CGM &amp; Ceva Logistics</span>
                             </div>
                         </div>
-
-                        <p class="text-xs font-medium text-slate-600 dark:text-slate-400 mb-3 italic" data-i18n="exp_cmacgm_sector">
+                        <div class="flex items-center justify-between sm:justify-end gap-3 shrink-0">
+                            <span class="text-[11px] font-mono text-slate-600 dark:text-slate-400">AWS S3 · Snowflake · Kafka</span>
+                            <span class="exp-chevron-wrap w-7 h-7 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 flex items-center justify-center shrink-0">
+                                <svg class="exp-accordion-icon w-3.5 h-3.5 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                            </span>
+                        </div>
+                    </button>
+                    <div id="exp-panel-cmacgm" class="exp-accordion-panel hidden px-4 sm:px-5 pb-5 pt-3 border-t border-slate-100 dark:border-slate-800/70 space-y-3">
+                        <p class="text-xs font-medium text-slate-600 dark:text-slate-400 italic" data-i18n="exp_cmacgm_sector">
                             Secteur : Logistique mondiale et transport maritime, Advisory
                         </p>
-
-                        <div class="text-sm text-slate-600 dark:text-slate-300 space-y-2 mb-4 leading-relaxed">
+                        <div class="text-sm text-slate-600 dark:text-slate-300 space-y-2 leading-relaxed">
                             <p><strong data-i18n="exp_label_context">Contexte :</strong> <span data-i18n="exp_cmacgm_context">Suite au rachat de Ceva Logistics par CMA-CGM, interconnexion et convergence des SI (hébergement Ceva On-Premise vers Cloud AWS CMA-CGM) pour remonter les données au groupe et délivrer une vision 360° du Business groupe.</span></p>
                             <ul class="list-disc list-inside space-y-1 pl-1 text-slate-600 dark:text-slate-300 text-xs sm:text-sm">
                                 <li data-i18n="exp_cmacgm_bullet1">Conception et rédaction des dossiers d'architecture avec analyse d'impacts, avantages/inconvénients.</li>
@@ -581,7 +558,6 @@
                                 <li data-i18n="exp_cmacgm_bullet3">Stratégies de tests, sécurisation des accès IAM et intégration analytique (Snowflake, Incorta).</li>
                             </ul>
                         </div>
-
                         <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-800">
                             <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">AWS S3</span>
                             <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Snowflake</span>
@@ -596,25 +572,28 @@
                     </div>
                 </div>
 
-                <!-- 3. DILA (service-public.fr) -->
-                <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
-                    <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                            <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_dila_role">Tech Lead / Architecte</h3>
-                                <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">DILA (Direction de l'Information Légale et Administrative)</p>
-                            </div>
-                            <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
-                                <i class="far fa-calendar-alt mr-1" aria-hidden="true"></i> <span data-i18n="exp_dila_dates">Novembre 2020 - Juin 2022</span>
+                <!-- 3. DILA -->
+                <div class="timeline-card">
+                    <button type="button" aria-expanded="false" aria-controls="exp-panel-dila" class="exp-accordion-btn w-full px-4 sm:px-5 py-3.5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-left hover:bg-slate-100/60 dark:hover:bg-slate-800/40 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 min-w-0">
+                            <span class="sm:w-52 shrink-0 text-xs font-mono text-slate-600 dark:text-slate-400" data-i18n="exp_dila_dates">Novembre 2020 - Juin 2022</span>
+                            <div class="flex flex-wrap items-baseline gap-x-2 min-w-0">
+                                <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_dila_role">Tech Lead / Architecte</h3>
+                                <span class="text-xs sm:text-sm font-semibold text-brand-700 dark:text-brand-400">DILA (Direction de l'Information Légale et Administrative)</span>
                             </div>
                         </div>
-
-                        <p class="text-xs font-medium text-slate-600 dark:text-slate-400 mb-3 italic" data-i18n="exp_dila_sector">
+                        <div class="flex items-center justify-between sm:justify-end gap-3 shrink-0">
+                            <span class="text-[11px] font-mono text-slate-600 dark:text-slate-400">Spring · Terraform · Jenkins</span>
+                            <span class="exp-chevron-wrap w-7 h-7 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 flex items-center justify-center shrink-0">
+                                <svg class="exp-accordion-icon w-3.5 h-3.5 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                            </span>
+                        </div>
+                    </button>
+                    <div id="exp-panel-dila" class="exp-accordion-panel hidden px-4 sm:px-5 pb-5 pt-3 border-t border-slate-100 dark:border-slate-800/70 space-y-3">
+                        <p class="text-xs font-medium text-slate-600 dark:text-slate-400 italic" data-i18n="exp_dila_sector">
                             Secteur : Service public numérique (service-public.fr - 10 personnes)
                         </p>
-
-                        <div class="text-sm text-slate-600 dark:text-slate-300 space-y-2 mb-4 leading-relaxed">
+                        <div class="text-sm text-slate-600 dark:text-slate-300 space-y-2 leading-relaxed">
                             <p><strong data-i18n="exp_label_context">Contexte :</strong> <span data-i18n="exp_dila_context">Responsable de l'équipe projet SP (service-public.fr) pilotée en méthode Agile (Scrum) dans une trajectoire de transition vers le Cloud.</span></p>
                             <ul class="list-disc list-inside space-y-1 pl-1 text-slate-600 dark:text-slate-300 text-xs sm:text-sm">
                                 <li data-i18n="exp_dila_bullet1">Élaboration du design technique des produits et intégration dans le SI global.</li>
@@ -623,7 +602,6 @@
                                 <li data-i18n="exp_dila_bullet4">Maintien en conditions opérationnelles, gestion des alertes et optimisation haute disponibilité (Nginx, Varnish, Elastic).</li>
                             </ul>
                         </div>
-
                         <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-800">
                             <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Java &amp; Python</span>
                             <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Spring</span>
@@ -638,24 +616,27 @@
                 </div>
 
                 <!-- 4. PwC -->
-                <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
-                    <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                            <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_pwc_role">Architecte Solution (Digital Factory)</h3>
-                                <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">PricewaterhouseCoopers (PwC)</p>
-                            </div>
-                            <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
-                                <i class="far fa-calendar-alt mr-1" aria-hidden="true"></i> <span data-i18n="exp_pwc_dates">Novembre 2019 - Septembre 2020</span>
+                <div class="timeline-card">
+                    <button type="button" aria-expanded="false" aria-controls="exp-panel-pwc" class="exp-accordion-btn w-full px-4 sm:px-5 py-3.5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-left hover:bg-slate-100/60 dark:hover:bg-slate-800/40 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 min-w-0">
+                            <span class="sm:w-52 shrink-0 text-xs font-mono text-slate-600 dark:text-slate-400" data-i18n="exp_pwc_dates">Novembre 2019 - Septembre 2020</span>
+                            <div class="flex flex-wrap items-baseline gap-x-2 min-w-0">
+                                <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_pwc_role">Architecte Solution (Digital Factory)</h3>
+                                <span class="text-xs sm:text-sm font-semibold text-brand-700 dark:text-brand-400">PricewaterhouseCoopers (PwC)</span>
                             </div>
                         </div>
-
-                        <p class="text-xs font-medium text-slate-600 dark:text-slate-400 mb-3 italic" data-i18n="exp_pwc_sector">
+                        <div class="flex items-center justify-between sm:justify-end gap-3 shrink-0">
+                            <span class="text-[11px] font-mono text-slate-600 dark:text-slate-400">Azure · NLP / NER · Python</span>
+                            <span class="exp-chevron-wrap w-7 h-7 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 flex items-center justify-center shrink-0">
+                                <svg class="exp-accordion-icon w-3.5 h-3.5 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                            </span>
+                        </div>
+                    </button>
+                    <div id="exp-panel-pwc" class="exp-accordion-panel hidden px-4 sm:px-5 pb-5 pt-3 border-t border-slate-100 dark:border-slate-800/70 space-y-3">
+                        <p class="text-xs font-medium text-slate-600 dark:text-slate-400 italic" data-i18n="exp_pwc_sector">
                             Secteur : Conseil, Audit &amp; Fiscalité / Comptabilité (Digital Factory - 20 personnes)
                         </p>
-
-                        <div class="text-sm text-slate-600 dark:text-slate-300 space-y-2 mb-4 leading-relaxed">
+                        <div class="text-sm text-slate-600 dark:text-slate-300 space-y-2 leading-relaxed">
                             <p><strong data-i18n="exp_label_context">Contexte :</strong> <span data-i18n="exp_pwc_context">Participation active au développement de la Digital Factory en proposant des approches concrètes d'intégration de l'Intelligence Artificielle et de la Data dans les outils de conseil et de finance.</span></p>
                             <ul class="list-disc list-inside space-y-1 pl-1 text-slate-600 dark:text-slate-300 text-xs sm:text-sm">
                                 <li data-i18n-html="true" data-i18n="exp_pwc_bullet1"><strong>Scanned PDF Data Extraction :</strong> Réalisation d'un POV (Proof of Value) sur la numérisation intelligente de documents scannés : OCR avec Tesseract, NLP avec reconnaissance d'entités nommées (NER) et Rule-Based Search pour rendre les documents recherchables et analysables.</li>
@@ -663,7 +644,6 @@
                                 <li data-i18n-html="true" data-i18n="exp_pwc_bullet3"><strong>Accellion/Kiteworks :</strong> Réalisation et architecture d'un POC d'intégration d'APIs pour la plateforme collaborative sécurisée.</li>
                             </ul>
                         </div>
-
                         <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-800">
                             <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Microsoft Azure</span>
                             <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Azure DevOps</span>
@@ -677,24 +657,27 @@
                 </div>
 
                 <!-- 5. SOFTEAM Group -->
-                <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
-                    <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                            <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_softeam_role">Responsable Innovation / Tech Lead</h3>
-                                <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">SOFTEAM Group (Lab Innovation IA &amp; RPA)</p>
-                            </div>
-                            <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
-                                <i class="far fa-calendar-alt mr-1" aria-hidden="true"></i> <span data-i18n="exp_softeam_dates">Avril 2017 - Août 2019</span>
+                <div class="timeline-card">
+                    <button type="button" aria-expanded="false" aria-controls="exp-panel-softeam" class="exp-accordion-btn w-full px-4 sm:px-5 py-3.5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-left hover:bg-slate-100/60 dark:hover:bg-slate-800/40 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 min-w-0">
+                            <span class="sm:w-52 shrink-0 text-xs font-mono text-slate-600 dark:text-slate-400" data-i18n="exp_softeam_dates">Avril 2017 - Août 2019</span>
+                            <div class="flex flex-wrap items-baseline gap-x-2 min-w-0">
+                                <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_softeam_role">Responsable Innovation / Tech Lead</h3>
+                                <span class="text-xs sm:text-sm font-semibold text-brand-700 dark:text-brand-400">SOFTEAM Group (Lab Innovation IA &amp; RPA)</span>
                             </div>
                         </div>
-
-                        <p class="text-xs font-medium text-slate-600 dark:text-slate-400 mb-3 italic" data-i18n="exp_softeam_sector">
+                        <div class="flex items-center justify-between sm:justify-end gap-3 shrink-0">
+                            <span class="text-[11px] font-mono text-slate-600 dark:text-slate-400">IBM Watson · RPA · IBM Cloud</span>
+                            <span class="exp-chevron-wrap w-7 h-7 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 flex items-center justify-center shrink-0">
+                                <svg class="exp-accordion-icon w-3.5 h-3.5 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                            </span>
+                        </div>
+                    </button>
+                    <div id="exp-panel-softeam" class="exp-accordion-panel hidden px-4 sm:px-5 pb-5 pt-3 border-t border-slate-100 dark:border-slate-800/70 space-y-3">
+                        <p class="text-xs font-medium text-slate-600 dark:text-slate-400 italic" data-i18n="exp_softeam_sector">
                             Secteur : Banque de détail, Finance de marché, Assurance, Pre-sales (1,5 M€ de CA généré en 2018)
                         </p>
-
-                        <div class="text-sm text-slate-600 dark:text-slate-300 space-y-2 mb-4 leading-relaxed">
+                        <div class="text-sm text-slate-600 dark:text-slate-300 space-y-2 leading-relaxed">
                             <p><strong data-i18n="exp_label_context">Contexte :</strong> <span data-i18n="exp_softeam_context">Industrialisation et direction technique de la plateforme d'innovation basée sur l'intelligence artificielle IBM Watson et sur la RPA (Automation Anywhere, UiPath). Animation d'une équipe cœur de 10 personnes et d'une communauté de 30+ consultants.</span></p>
                             <ul class="list-disc list-inside space-y-1 pl-1 text-slate-600 dark:text-slate-300 text-xs sm:text-sm">
                                 <li data-i18n="exp_softeam_bullet1">Mise en production d'une dizaine de robots (bots) RPA &amp; IA pour une banque en ligne (redirection automatique d'e-mails, qualification et accusés de réception intelligents).</li>
@@ -703,7 +686,6 @@
                                 <li data-i18n="exp_softeam_bullet4">Gestion des identités, sécurisation et gouvernance des ressources multi-cloud (IBM Cloud, Azure, AWS).</li>
                             </ul>
                         </div>
-
                         <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-800">
                             <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">IBM Watson (NLU, NLC, Speech)</span>
                             <span class="px-2 py-0.5 text-xs rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono">Automation Anywhere</span>
@@ -718,37 +700,38 @@
                 </div>
 
                 <!-- Accessible Accordion Toggle for Earlier Career (2008-2017) -->
-                <div class="relative no-print">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-4 w-4 h-4 rounded-full bg-brand-500/20 border-2 border-brand-500 ring-4 ring-slate-50 dark:ring-slate-950"></div>
-                    <button id="toggle-earlier-exp" type="button" aria-expanded="false" aria-controls="earlier-experiences" class="w-full bg-slate-100/50 dark:bg-slate-900/50 rounded-xl p-4 sm:p-5 border border-dashed border-slate-300 dark:border-slate-700 hover:border-brand-500 dark:hover:border-brand-500 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-left transition-all group focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
-                        <div class="space-y-1">
-                            <span id="toggle-earlier-exp-label" class="inline-flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors" data-i18n="exp_earlier_show">
+                <div class="no-print">
+                    <button id="toggle-earlier-exp" type="button" aria-expanded="false" aria-controls="earlier-experiences" class="w-full px-4 sm:px-5 py-3.5 sm:py-4 bg-slate-100/50 dark:bg-slate-900/60 hover:bg-slate-100 dark:hover:bg-slate-800/60 flex items-center justify-between gap-3 text-left transition-all group focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                        <div class="space-y-0.5">
+                            <span id="toggle-earlier-exp-label" class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-brand-700 dark:text-brand-400 transition-colors" data-i18n="exp_earlier_show">
                                 Voir le parcours antérieur (2008-2017, 8 missions)
                             </span>
                             <span class="block text-xs text-slate-600 dark:text-slate-400 font-medium" data-i18n="exp_earlier_summary">
                                 CA-CIB, ASP, ERDF (Enedis), LCH.Clearnet, Atos Worldline, GRDF
                             </span>
                         </div>
-                        <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 group-hover:bg-brand-50 dark:group-hover:bg-brand-950/60 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-all shrink-0 self-end sm:self-center">
-                            <i id="toggle-earlier-exp-icon" class="fas fa-chevron-down text-xs transition-transform duration-200" aria-hidden="true"></i>
+                        <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-all shrink-0">
+                            <svg id="toggle-earlier-exp-icon" class="w-3.5 h-3.5 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
                         </span>
                     </button>
                 </div>
 
-                <!-- Earlier Experiences (Collapsed on screen, auto-expanded on Print) -->
-                <div id="earlier-experiences" class="hidden space-y-10">
+            </div>
+
+            <!-- Earlier Experiences (Collapsed on screen, auto-expanded on Print) -->
+            <div id="earlier-experiences" class="hidden rounded-xl border border-slate-200 dark:border-slate-800 divide-y divide-slate-200 dark:divide-slate-800 bg-slate-100/20 dark:bg-slate-900/40">
+
 
                 <!-- 6. CA-CIB -->
-                <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
-                    <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
+                <div class="timeline-card p-5 sm:p-6">
+                    <div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
                                 <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_cacib_role">Architecte Applicatif &amp; Expert Technique</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">Crédit Agricole CIB (CA-CIB)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
-                                <i class="far fa-calendar-alt mr-1" aria-hidden="true"></i> <span data-i18n="exp_cacib_dates">Juin 2015 - Avril 2017</span>
+                                <svg class="w-3.5 h-3.5 inline-block mr-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> <span data-i18n="exp_cacib_dates">Juin 2015 - Avril 2017</span>
                             </div>
                         </div>
 
@@ -778,16 +761,15 @@
                 </div>
 
                 <!-- 7. ASP -->
-                <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
-                    <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
+                <div class="timeline-card p-5 sm:p-6">
+                    <div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
                                 <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_asp_role">Expert Technique</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">ASP (Agence de Services et de Paiement)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
-                                <i class="far fa-calendar-alt mr-1" aria-hidden="true"></i> <span data-i18n="exp_asp_dates">Octobre 2014 - Février 2015</span>
+                                <svg class="w-3.5 h-3.5 inline-block mr-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> <span data-i18n="exp_asp_dates">Octobre 2014 - Février 2015</span>
                             </div>
                         </div>
 
@@ -807,16 +789,15 @@
                 </div>
 
                 <!-- 8. ERDF -->
-                <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
-                    <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
+                <div class="timeline-card p-5 sm:p-6">
+                    <div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
                                 <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_erdf_role">Expert Technique &amp; SCRUM Master</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">ERDF (Enedis)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
-                                <i class="far fa-calendar-alt mr-1" aria-hidden="true"></i> <span data-i18n="exp_erdf_dates">Mai 2014 - Novembre 2014</span>
+                                <svg class="w-3.5 h-3.5 inline-block mr-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> <span data-i18n="exp_erdf_dates">Mai 2014 - Novembre 2014</span>
                             </div>
                         </div>
 
@@ -835,16 +816,15 @@
                 </div>
 
                 <!-- 9. Oceane Consulting -->
-                <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
-                    <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
+                <div class="timeline-card p-5 sm:p-6">
+                    <div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
                                 <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_oceane_role">Expert Technique</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">Oceane Consulting (Projets Internes &amp; Clients)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
-                                <i class="far fa-calendar-alt mr-1" aria-hidden="true"></i> <span data-i18n="exp_oceane_dates">Novembre 2013 - Mai 2014</span>
+                                <svg class="w-3.5 h-3.5 inline-block mr-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> <span data-i18n="exp_oceane_dates">Novembre 2013 - Mai 2014</span>
                             </div>
                         </div>
 
@@ -863,16 +843,15 @@
                 </div>
 
                 <!-- 10. LCH.Clearnet -->
-                <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
-                    <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
+                <div class="timeline-card p-5 sm:p-6">
+                    <div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
                                 <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_lch_role">Expert Technique &amp; SCRUM Master</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">LCH.Clearnet</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
-                                <i class="far fa-calendar-alt mr-1" aria-hidden="true"></i> <span data-i18n="exp_lch_dates">Mai 2013 - Décembre 2013</span>
+                                <svg class="w-3.5 h-3.5 inline-block mr-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> <span data-i18n="exp_lch_dates">Mai 2013 - Décembre 2013</span>
                             </div>
                         </div>
 
@@ -891,16 +870,15 @@
                 </div>
 
                 <!-- 11. Atos Worldline -->
-                <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
-                    <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
+                <div class="timeline-card p-5 sm:p-6">
+                    <div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
                                 <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_worldline_role">Expert Technique</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">Atos Worldline</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
-                                <i class="far fa-calendar-alt mr-1" aria-hidden="true"></i> <span data-i18n="exp_worldline_dates">Mars 2012 - Mai 2013</span>
+                                <svg class="w-3.5 h-3.5 inline-block mr-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> <span data-i18n="exp_worldline_dates">Mars 2012 - Mai 2013</span>
                             </div>
                         </div>
 
@@ -919,16 +897,15 @@
                 </div>
 
                 <!-- 12. Resocom -->
-                <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
-                    <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
+                <div class="timeline-card p-5 sm:p-6">
+                    <div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
                                 <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_resocom_role">Ingénieur d'études Java/JEE</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">Resocom</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
-                                <i class="far fa-calendar-alt mr-1" aria-hidden="true"></i> <span data-i18n="exp_resocom_dates">Septembre 2011 - Mars 2012</span>
+                                <svg class="w-3.5 h-3.5 inline-block mr-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> <span data-i18n="exp_resocom_dates">Septembre 2011 - Mars 2012</span>
                             </div>
                         </div>
 
@@ -947,16 +924,15 @@
                 </div>
 
                 <!-- 13. GDF SUEZ & GRDF -->
-                <div class="relative timeline-card group">
-                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 ring-4 ring-slate-50 dark:ring-slate-950 transition-colors"></div>
-                    <div class="bg-slate-100/40 dark:bg-slate-900/50 rounded-xl p-6 sm:p-7 transition-colors border border-slate-200 dark:border-slate-800">
+                <div class="timeline-card p-5 sm:p-6">
+                    <div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
                                 <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50" data-i18n="exp_grdf_role">Ingénieur d'études Java/JEE &amp; Responsable d'Application</h3>
                                 <p class="text-brand-700 dark:text-brand-400 font-semibold text-sm">GDF SUEZ &amp; GRDF (Capgemini)</p>
                             </div>
                             <div class="text-xs font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/80 px-3 py-1 rounded-lg self-start sm:self-auto">
-                                <i class="far fa-calendar-alt mr-1" aria-hidden="true"></i> <span data-i18n="exp_grdf_dates">Décembre 2008 - Août 2011</span>
+                                <svg class="w-3.5 h-3.5 inline-block mr-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> <span data-i18n="exp_grdf_dates">Décembre 2008 - Août 2011</span>
                             </div>
                         </div>
 
@@ -974,9 +950,8 @@
                     </div>
                 </div>
 
-                </div><!-- /#earlier-experiences -->
+                            </div><!-- /#earlier-experiences -->
 
-            </div>
         </section>
 
         <!-- CERTIFICATIONS -->
@@ -990,244 +965,185 @@
                 </p>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                
-                <!-- TOGAF -->
-                <div class="cert-card bg-slate-100/40 dark:bg-slate-900/60 p-5 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:border-brand-500/60 transition-all group">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between">
-                            <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
-                                <i class="fas fa-sitemap" aria-hidden="true"></i>
+            <div class="print-avoid-break rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 overflow-hidden shadow-sm">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-slate-200 dark:bg-slate-800">
+                    <!-- TOGAF -->
+                    <div class="cert-card bg-slate-50 dark:bg-slate-900 hover:bg-slate-100/80 dark:hover:bg-slate-800/70 p-5 flex flex-col justify-between min-h-[154px] transition-colors group">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between gap-2 text-xs">
+                                <span class="text-slate-600 dark:text-slate-400 font-medium" data-i18n="cert_label_arch">Architecture SI</span>
+                                <span class="font-mono font-semibold tabular-nums text-slate-700 dark:text-slate-300" data-i18n="cert_status_in_progress">En cours</span>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700" data-i18n="cert_status_in_progress">En cours</span>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors leading-snug">TOGAF Standard</h3>
+                            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">The Open Group Architecture Framework</p>
                         </div>
-                        <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">TOGAF Standard</h3>
-                            <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">The Open Group Architecture Framework</p>
+                        <div class="pt-4 flex items-center justify-between gap-2 text-xs">
+                            <span class="text-slate-600 dark:text-slate-400">The Open Group</span>
+                            <span class="font-semibold text-amber-700 dark:text-amber-400" data-i18n="cert_status_prep">En préparation</span>
                         </div>
                     </div>
-                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800/80 mt-4 flex items-center justify-between text-xs">
-                        <div>
-                            <span class="text-slate-600 dark:text-slate-400 block" data-i18n="cert_label_arch">Architecture SI</span>
-                            <span class="font-medium text-slate-600 dark:text-slate-400">The Open Group</span>
-                        </div>
-                        <span class="text-xs font-semibold text-brand-700 dark:text-brand-300 bg-brand-500/10 px-2 py-0.5 rounded border border-brand-500/25" data-i18n="cert_status_prep">En préparation</span>
-                    </div>
-                </div>
 
-                <!-- CKAD -->
-                <div class="cert-card bg-slate-100/40 dark:bg-slate-900/60 p-5 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:border-brand-500/60 transition-all group">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between">
-                            <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
-                                <i class="fab fa-docker" aria-hidden="true"></i>
+                    <!-- CKAD -->
+                    <div class="cert-card bg-slate-50 dark:bg-slate-900 hover:bg-slate-100/80 dark:hover:bg-slate-800/70 p-5 flex flex-col justify-between min-h-[154px] transition-colors group">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between gap-2 text-xs">
+                                <span class="text-slate-600 dark:text-slate-400 font-medium">Cloud Native &amp; K8s</span>
+                                <span class="font-mono font-semibold tabular-nums text-slate-700 dark:text-slate-300">2023</span>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2023</span>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors leading-snug">CKAD</h3>
+                            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Certified Kubernetes Application Developer</p>
                         </div>
-                        <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">CKAD</h3>
-                            <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Certified Kubernetes Application Developer</p>
+                        <div class="pt-4 flex items-center justify-between gap-2 text-xs">
+                            <span class="text-slate-600 dark:text-slate-400">Linux Foundation</span>
+                            <a href="https://www.credly.com/badges/deee20ac-c130-4e71-a1d7-270eb6189f12/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-brand-700 dark:text-brand-400 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded group/btn" title="Vérifier le badge officiel Credly" data-i18n-attr="title:cert_credly_title">
+                                <span data-i18n="cert_btn_credly">Badge Credly</span>
+                                <svg class="w-3 h-3 shrink-0 group-hover/btn:translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
                         </div>
                     </div>
-                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800/80 mt-4 flex items-center justify-between text-xs">
-                        <div>
-                            <span class="text-slate-600 dark:text-slate-400 block">Cloud Native &amp; K8s</span>
-                            <span class="font-medium text-slate-600 dark:text-slate-400">Linux Foundation</span>
-                        </div>
-                        <a href="https://www.credly.com/badges/deee20ac-c130-4e71-a1d7-270eb6189f12/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-brand-500/10 hover:bg-brand-700 text-brand-700 hover:text-slate-50 dark:bg-brand-500/15 dark:hover:bg-brand-700 dark:text-brand-300 dark:hover:text-slate-50 active:scale-[0.98] font-semibold transition-all shadow-sm group/btn" title="Vérifier le badge officiel Credly" data-i18n-attr="title:cert_credly_title">
-                            <span data-i18n="cert_btn_credly">Badge Credly</span>
-                            <i class="fas fa-arrow-up-right-from-square text-xs group-hover/btn:translate-x-0.5 transition-transform" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
 
-                <!-- Azure AI -->
-                <div class="cert-card bg-slate-100/40 dark:bg-slate-900/60 p-5 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:border-brand-500/60 transition-all group">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between">
-                            <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
-                                <i class="fab fa-microsoft" aria-hidden="true"></i>
+                    <!-- Azure AI -->
+                    <div class="cert-card bg-slate-50 dark:bg-slate-900 hover:bg-slate-100/80 dark:hover:bg-slate-800/70 p-5 flex flex-col justify-between min-h-[154px] transition-colors group">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between gap-2 text-xs">
+                                <span class="text-slate-600 dark:text-slate-400 font-medium" data-i18n="cert_label_ai">Intelligence Artificielle</span>
+                                <span class="font-mono font-semibold tabular-nums text-slate-700 dark:text-slate-300">2020</span>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2020</span>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors leading-snug">Azure AI Engineer</h3>
+                            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Microsoft Certified: Azure AI Engineer Associate</p>
                         </div>
-                        <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">Azure AI Engineer</h3>
-                            <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Microsoft Certified: Azure AI Engineer Associate</p>
+                        <div class="pt-4 flex items-center justify-between gap-2 text-xs">
+                            <span class="text-slate-600 dark:text-slate-400">Microsoft</span>
+                            <a href="https://www.credly.com/badges/106f9760-6b9c-4630-bd57-4c441335874b/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-brand-700 dark:text-brand-400 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded group/btn" title="Vérifier le badge officiel Credly" data-i18n-attr="title:cert_credly_title">
+                                <span data-i18n="cert_btn_credly">Badge Credly</span>
+                                <svg class="w-3 h-3 shrink-0 group-hover/btn:translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
                         </div>
                     </div>
-                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800/80 mt-4 flex items-center justify-between text-xs">
-                        <div>
-                            <span class="text-slate-600 dark:text-slate-400 block" data-i18n="cert_label_ai">Intelligence Artificielle</span>
-                            <span class="font-medium text-slate-600 dark:text-slate-400">Microsoft</span>
-                        </div>
-                        <a href="https://www.credly.com/badges/106f9760-6b9c-4630-bd57-4c441335874b/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-brand-500/10 hover:bg-brand-700 text-brand-700 hover:text-slate-50 dark:bg-brand-500/15 dark:hover:bg-brand-700 dark:text-brand-300 dark:hover:text-slate-50 active:scale-[0.98] font-semibold transition-all shadow-sm group/btn" title="Vérifier le badge officiel Credly" data-i18n-attr="title:cert_credly_title">
-                            <span data-i18n="cert_btn_credly">Badge Credly</span>
-                            <i class="fas fa-arrow-up-right-from-square text-xs group-hover/btn:translate-x-0.5 transition-transform" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
 
-                <!-- Automation Anywhere -->
-                <div class="cert-card bg-slate-100/40 dark:bg-slate-900/60 p-5 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:border-brand-500/60 transition-all group">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between">
-                            <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
-                                <i class="fas fa-robot" aria-hidden="true"></i>
+                    <!-- Automation Anywhere -->
+                    <div class="cert-card bg-slate-50 dark:bg-slate-900 hover:bg-slate-100/80 dark:hover:bg-slate-800/70 p-5 flex flex-col justify-between min-h-[154px] transition-colors group">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between gap-2 text-xs">
+                                <span class="text-slate-600 dark:text-slate-400 font-medium" data-i18n="cert_label_rpa">Robotisation (RPA)</span>
+                                <span class="font-mono font-semibold tabular-nums text-slate-700 dark:text-slate-300">2018</span>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2018</span>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors leading-snug">Advanced RPA</h3>
+                            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Certified Advanced RPA Professional</p>
                         </div>
-                        <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">Advanced RPA</h3>
-                            <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Certified Advanced RPA Professional</p>
+                        <div class="pt-4 flex items-center justify-between gap-2 text-xs">
+                            <span class="text-slate-600 dark:text-slate-400">Automation Anywhere</span>
+                            <a href="https://certificates.automationanywhere.com/vutt0a4t#acc.TthHmG0s" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-brand-700 dark:text-brand-400 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded group/btn" title="Vérifier le diplôme officiel Automation Anywhere" data-i18n-attr="title:cert_aa_title">
+                                <span data-i18n="cert_btn_certificate">Certificat</span>
+                                <svg class="w-3 h-3 shrink-0 group-hover/btn:translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
                         </div>
                     </div>
-                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800/80 mt-4 flex items-center justify-between text-xs">
-                        <div>
-                            <span class="text-slate-600 dark:text-slate-400 block" data-i18n="cert_label_rpa">Robotisation (RPA)</span>
-                            <span class="font-medium text-slate-600 dark:text-slate-400">Automation Anywhere</span>
-                        </div>
-                        <a href="https://certificates.automationanywhere.com/vutt0a4t#acc.TthHmG0s" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-brand-500/10 hover:bg-brand-700 text-brand-700 hover:text-slate-50 dark:bg-brand-500/15 dark:hover:bg-brand-700 dark:text-brand-300 dark:hover:text-slate-50 active:scale-[0.98] font-semibold transition-all shadow-sm group/btn" title="Vérifier le diplôme officiel Automation Anywhere" data-i18n-attr="title:cert_aa_title">
-                            <span data-i18n="cert_btn_certificate">Certificat</span>
-                            <i class="fas fa-arrow-up-right-from-square text-xs group-hover/btn:translate-x-0.5 transition-transform" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
 
-                <!-- IBM Cloud -->
-                <div class="cert-card bg-slate-100/40 dark:bg-slate-900/60 p-5 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:border-brand-500/60 transition-all group">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between">
-                            <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
-                                <i class="fas fa-cloud" aria-hidden="true"></i>
+                    <!-- IBM Cloud -->
+                    <div class="cert-card bg-slate-50 dark:bg-slate-900 hover:bg-slate-100/80 dark:hover:bg-slate-800/70 p-5 flex flex-col justify-between min-h-[154px] transition-colors group">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between gap-2 text-xs">
+                                <span class="text-slate-600 dark:text-slate-400 font-medium" data-i18n="cert_label_cloud_arch">Cloud Architecture</span>
+                                <span class="font-mono font-semibold tabular-nums text-slate-700 dark:text-slate-300">2017</span>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2017</span>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors leading-snug">IBM Cloud Platform</h3>
+                            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Certified Application Developer - Cloud Platform V2</p>
                         </div>
-                        <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">IBM Cloud Platform</h3>
-                            <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Certified Application Developer - Cloud Platform V2</p>
+                        <div class="pt-4 flex items-center justify-between gap-2 text-xs">
+                            <span class="text-slate-600 dark:text-slate-400">IBM Certification</span>
+                            <a href="https://www.credly.com/badges/1fde94c6-e71a-44f0-866a-12925ab3ef80/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-brand-700 dark:text-brand-400 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded group/btn" title="Vérifier le badge officiel Credly" data-i18n-attr="title:cert_credly_title">
+                                <span data-i18n="cert_btn_credly">Badge Credly</span>
+                                <svg class="w-3 h-3 shrink-0 group-hover/btn:translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
                         </div>
                     </div>
-                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800/80 mt-4 flex items-center justify-between text-xs">
-                        <div>
-                            <span class="text-slate-600 dark:text-slate-400 block" data-i18n="cert_label_cloud_arch">Cloud Architecture</span>
-                            <span class="font-medium text-slate-600 dark:text-slate-400">IBM Certification</span>
-                        </div>
-                        <a href="https://www.credly.com/badges/1fde94c6-e71a-44f0-866a-12925ab3ef80/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-brand-500/10 hover:bg-brand-700 text-brand-700 hover:text-slate-50 dark:bg-brand-500/15 dark:hover:bg-brand-700 dark:text-brand-300 dark:hover:text-slate-50 active:scale-[0.98] font-semibold transition-all shadow-sm group/btn" title="Vérifier le badge officiel Credly" data-i18n-attr="title:cert_credly_title">
-                            <span data-i18n="cert_btn_credly">Badge Credly</span>
-                            <i class="fas fa-arrow-up-right-from-square text-xs group-hover/btn:translate-x-0.5 transition-transform" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
 
-                <!-- IBM Watson -->
-                <div class="cert-card bg-slate-100/40 dark:bg-slate-900/60 p-5 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:border-brand-500/60 transition-all group">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between">
-                            <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
-                                <i class="fas fa-brain" aria-hidden="true"></i>
+                    <!-- IBM Watson -->
+                    <div class="cert-card bg-slate-50 dark:bg-slate-900 hover:bg-slate-100/80 dark:hover:bg-slate-800/70 p-5 flex flex-col justify-between min-h-[154px] transition-colors group">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between gap-2 text-xs">
+                                <span class="text-slate-600 dark:text-slate-400 font-medium" data-i18n="cert_label_cognitive">Cognitive &amp; IA</span>
+                                <span class="font-mono font-semibold tabular-nums text-slate-700 dark:text-slate-300">2017</span>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2017</span>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors leading-snug">IBM Watson V3</h3>
+                            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Certified Application Developer - Watson V3</p>
                         </div>
-                        <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">IBM Watson V3</h3>
-                            <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Certified Application Developer - Watson V3</p>
+                        <div class="pt-4 flex items-center justify-between gap-2 text-xs">
+                            <span class="text-slate-600 dark:text-slate-400">IBM Watson</span>
+                            <a href="https://www.credly.com/badges/a6402761-13d3-4530-9c3c-e4106048ad55/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-brand-700 dark:text-brand-400 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded group/btn" title="Vérifier le badge officiel Credly" data-i18n-attr="title:cert_credly_title">
+                                <span data-i18n="cert_btn_credly">Badge Credly</span>
+                                <svg class="w-3 h-3 shrink-0 group-hover/btn:translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
                         </div>
                     </div>
-                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800/80 mt-4 flex items-center justify-between text-xs">
-                        <div>
-                            <span class="text-slate-600 dark:text-slate-400 block" data-i18n="cert_label_cognitive">Cognitive &amp; IA</span>
-                            <span class="font-medium text-slate-600 dark:text-slate-400">IBM Watson</span>
-                        </div>
-                        <a href="https://www.credly.com/badges/a6402761-13d3-4530-9c3c-e4106048ad55/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-brand-500/10 hover:bg-brand-700 text-brand-700 hover:text-slate-50 dark:bg-brand-500/15 dark:hover:bg-brand-700 dark:text-brand-300 dark:hover:text-slate-50 active:scale-[0.98] font-semibold transition-all shadow-sm group/btn" title="Vérifier le badge officiel Credly" data-i18n-attr="title:cert_credly_title">
-                            <span data-i18n="cert_btn_credly">Badge Credly</span>
-                            <i class="fas fa-arrow-up-right-from-square text-xs group-hover/btn:translate-x-0.5 transition-transform" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
 
-                <!-- Jenkins Engineer -->
-                <div class="cert-card bg-slate-100/40 dark:bg-slate-900/60 p-5 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:border-brand-500/60 transition-all group">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between">
-                            <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
-                                <i class="fas fa-vial-circle-check" aria-hidden="true"></i>
+                    <!-- Jenkins Engineer -->
+                    <div class="cert-card bg-slate-50 dark:bg-slate-900 hover:bg-slate-100/80 dark:hover:bg-slate-800/70 p-5 flex flex-col justify-between min-h-[154px] transition-colors group">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between gap-2 text-xs">
+                                <span class="text-slate-600 dark:text-slate-400 font-medium" data-i18n="cert_label_cicd">CI/CD &amp; DevOps</span>
+                                <span class="font-mono font-semibold tabular-nums text-slate-700 dark:text-slate-300">2016</span>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2016</span>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors leading-snug">Jenkins Engineer</h3>
+                            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Certified Jenkins Engineer</p>
                         </div>
-                        <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">Jenkins Engineer</h3>
-                            <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Certified Jenkins Engineer</p>
+                        <div class="pt-4 flex items-center justify-between gap-2 text-xs">
+                            <span class="text-slate-600 dark:text-slate-400">CloudBees</span>
+                            <a href="https://certificates.cloudbees.com/22c0b620-ade2-44ee-a2fd-5df89fcafcdd#acc.bx0O1qQL" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-brand-700 dark:text-brand-400 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded group/btn" title="Vérifier le certificat officiel CloudBees" data-i18n-attr="title:cert_cloudbees_title">
+                                <span data-i18n="cert_btn_certificate">Certificat</span>
+                                <svg class="w-3 h-3 shrink-0 group-hover/btn:translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
                         </div>
                     </div>
-                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800/80 mt-4 flex items-center justify-between text-xs">
-                        <div>
-                            <span class="text-slate-600 dark:text-slate-400 block" data-i18n="cert_label_cicd">CI/CD &amp; DevOps</span>
-                            <span class="font-medium text-slate-600 dark:text-slate-400">CloudBees</span>
-                        </div>
-                        <a href="https://certificates.cloudbees.com/22c0b620-ade2-44ee-a2fd-5df89fcafcdd#acc.bx0O1qQL" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-brand-500/10 hover:bg-brand-700 text-brand-700 hover:text-slate-50 dark:bg-brand-500/15 dark:hover:bg-brand-700 dark:text-brand-300 dark:hover:text-slate-50 active:scale-[0.98] font-semibold transition-all shadow-sm group/btn" title="Vérifier le certificat officiel CloudBees" data-i18n-attr="title:cert_cloudbees_title">
-                            <span data-i18n="cert_btn_certificate">Certificat</span>
-                            <i class="fas fa-arrow-up-right-from-square text-xs group-hover/btn:translate-x-0.5 transition-transform" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
 
-                <!-- Scrum Master -->
-                <div class="cert-card bg-slate-100/40 dark:bg-slate-900/60 p-5 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:border-brand-500/60 transition-all group">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between">
-                            <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
-                                <i class="fas fa-person-running" aria-hidden="true"></i>
+                    <!-- Scrum Master -->
+                    <div class="cert-card bg-slate-50 dark:bg-slate-900 hover:bg-slate-100/80 dark:hover:bg-slate-800/70 p-5 flex flex-col justify-between min-h-[154px] transition-colors group">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between gap-2 text-xs">
+                                <span class="text-slate-600 dark:text-slate-400 font-medium" data-i18n="cert_label_agile">Méthodologie Agile</span>
+                                <span class="font-mono font-semibold tabular-nums text-slate-700 dark:text-slate-300">2016</span>
                             </div>
-                            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-md font-mono tabular-nums bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700">2016</span>
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors leading-snug">Scrum Master</h3>
+                            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Certified ScrumMaster (CSM)</p>
                         </div>
-                        <div>
-                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition-colors">Scrum Master</h3>
-                            <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Certified ScrumMaster (CSM)</p>
+                        <div class="pt-4 flex items-center justify-between gap-2 text-xs">
+                            <span class="text-slate-600 dark:text-slate-400">Scrum Alliance</span>
+                            <a href="https://www.scrumalliance.org/members/565310" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-brand-700 dark:text-brand-400 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded group/btn" title="Vérifier l'accréditation Scrum Alliance" data-i18n-attr="title:cert_scrum_title">
+                                <span data-i18n="cert_btn_scrum">Scrum Alliance</span>
+                                <svg class="w-3 h-3 shrink-0 group-hover/btn:translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
                         </div>
-                    </div>
-                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800/80 mt-4 flex items-center justify-between text-xs">
-                        <div>
-                            <span class="text-slate-600 dark:text-slate-400 block" data-i18n="cert_label_agile">Méthodologie Agile</span>
-                            <span class="font-medium text-slate-600 dark:text-slate-400">Scrum Alliance</span>
-                        </div>
-                        <a href="https://www.scrumalliance.org/members/565310" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-brand-500/10 hover:bg-brand-700 text-brand-700 hover:text-slate-50 dark:bg-brand-500/15 dark:hover:bg-brand-700 dark:text-brand-300 dark:hover:text-slate-50 active:scale-[0.98] font-semibold transition-all shadow-sm group/btn" title="Vérifier l'accréditation Scrum Alliance" data-i18n-attr="title:cert_scrum_title">
-                            <span data-i18n="cert_btn_scrum">Scrum Alliance</span>
-                            <i class="fas fa-arrow-up-right-from-square text-xs group-hover/btn:translate-x-0.5 transition-transform" aria-hidden="true"></i>
-                        </a>
                     </div>
                 </div>
 
-            </div>
-
-            <!-- Agrément Réglementaire (Activité Accessoire) -->
-            <div class="cert-card bg-slate-100/40 dark:bg-slate-900/60 p-5 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-emerald-500/40 transition-all mt-4">
-                <div class="flex items-start sm:items-center gap-4">
-                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-xl shrink-0">
-                        <i class="fas fa-scale-balanced" aria-hidden="true"></i>
-                    </div>
-                    <div>
-                        <div class="flex flex-wrap items-center gap-2 mb-1">
-                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="cert_orias_title">Conseiller en Gestion de Patrimoine (CGP)</h3>
-                            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25" data-i18n="cert_orias_badge">
-                                Activité exercée à titre accessoire
-                            </span>
+                <!-- Agrément Réglementaire (Activité Accessoire) -->
+                <div class="cert-card border-t border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-950/80 px-5 py-4 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                    <div class="flex items-start sm:items-center gap-3.5 min-w-0">
+                        <span class="w-9 h-9 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 text-brand-700 dark:text-brand-400 flex items-center justify-center shrink-0">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M5 7h14M5 7l-3 7h6l-3-7zM19 7l-3 7h6l-3-7zM8 21h8"/></svg>
+                        </span>
+                        <div class="min-w-0">
+                            <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs">
+                                <span class="font-semibold text-brand-700 dark:text-brand-400" data-i18n="cert_orias_eyebrow">Agrément ORIAS</span>
+                                <span class="text-slate-600 dark:text-slate-400">·</span>
+                                <span class="text-slate-600 dark:text-slate-400" data-i18n="cert_orias_badge">Activité exercée à titre accessoire</span>
+                            </div>
+                            <div class="flex flex-wrap items-baseline gap-x-2">
+                                <h3 class="text-sm font-bold text-slate-900 dark:text-slate-50" data-i18n="cert_orias_title">Conseiller en Gestion de Patrimoine (CGP)</h3>
+                                <span class="text-xs text-slate-600 dark:text-slate-400" data-i18n="cert_orias_desc">Intermédiaire d'Assurance, Banque et Finance immatriculé au registre officiel. Conseil patrimonial et investissements pour cadres &amp; entrepreneurs.</span>
+                            </div>
                         </div>
-                        <p class="text-xs text-slate-600 dark:text-slate-400" data-i18n="cert_orias_desc">
-                            Intermédiaire d'Assurance, Banque et Finance immatriculé au registre officiel. Conseil patrimonial et investissements pour cadres &amp; entrepreneurs.
-                        </p>
                     </div>
-                </div>
-                <div class="shrink-0 pt-2 sm:pt-0">
-                    <a href="https://www.orias.fr/home/showIntermediaire/850496373" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800/80 hover:bg-emerald-100 dark:hover:bg-emerald-900/40 transition-all group shadow-sm" title="Consulter l'immatriculation sur le registre officiel ORIAS" data-i18n-attr="title:cert_orias_title_attr">
-                        <i class="fas fa-shield-halved text-emerald-500" aria-hidden="true"></i>
+                    <a href="https://www.orias.fr/home/showIntermediaire/850496373" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-700 dark:text-brand-400 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded shrink-0 group/btn" title="Consulter l'immatriculation sur le registre officiel ORIAS" data-i18n-attr="title:cert_orias_title_attr">
                         <span data-i18n="cert_orias_btn">Registre Unique ORIAS</span>
-                        <i class="fas fa-arrow-up-right-from-square text-xs group-hover:translate-x-0.5 transition-transform" aria-hidden="true"></i>
+                        <svg class="w-3 h-3 shrink-0 group-hover/btn:translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
                     </a>
                 </div>
             </div>
         </section>
 
-        <!-- FORMATIONS & LANGUES (Unified Divided List + Compact Sidebar) -->
+        <!-- FORMATIONS & LANGUES (Open Dated Register + Reference Sidebar) -->
         <section id="formations" class="space-y-8 reveal-section">
             <div class="space-y-1.5 border-b border-slate-200 dark:border-slate-800 pb-4">
                 <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-50 tracking-tight" data-i18n="edu_section_title">
@@ -1238,73 +1154,53 @@
                 </p>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-                <!-- Diplômes (Divided Register, no stacked identical cards) -->
-                <div class="lg:col-span-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/40 dark:bg-slate-900/60 divide-y divide-slate-200 dark:divide-slate-800">
+                <!-- Diplômes (Open dated ledger, no enclosed box or icon squares) -->
+                <div class="lg:col-span-8 divide-y divide-slate-200 dark:divide-slate-800 border-b border-slate-200 dark:border-slate-800">
 
                     <!-- EMBA -->
-                    <div class="edu-card p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                        <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-xl bg-brand-500/10 text-brand-700 dark:text-brand-400 flex items-center justify-center text-lg shrink-0">
-                                <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                    <div class="edu-card py-4 flex flex-col sm:flex-row sm:items-baseline gap-2 sm:gap-6 first:pt-1">
+                        <div class="w-28 shrink-0 font-mono tabular-nums text-xs sm:text-sm font-bold text-brand-700 dark:text-brand-400">2025</div>
+                        <div class="flex-1 space-y-1">
+                            <div class="flex flex-wrap items-center gap-2.5">
+                                <h3 class="text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="edu_emba_title">Executive MBA (EMBA)</h3>
+                                <span class="px-2 py-0.5 rounded text-xs font-semibold bg-brand-500/10 text-brand-700 dark:text-brand-300 border border-brand-500/25" data-i18n="edu_emba_badge">Promotion 2025</span>
                             </div>
-                            <div>
-                                <div class="flex flex-wrap items-center gap-2 mb-1">
-                                    <h3 class="text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="edu_emba_title">Executive MBA (EMBA)</h3>
-                                    <span class="px-2 py-0.5 rounded-md text-xs font-bold font-mono tabular-nums bg-brand-500/10 text-brand-700 dark:text-brand-300 border border-brand-500/25">2025</span>
-                                </div>
-                                <p class="text-sm text-slate-700 dark:text-slate-300 font-medium" data-i18n="edu_emba_field">Administration et gestion des affaires, général</p>
-                                <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5" data-i18n="edu_emba_desc">Stratégie d'entreprise, gouvernance et transformation digitale</p>
-                            </div>
-                        </div>
-                        <div class="sm:text-right shrink-0">
-                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold bg-brand-700 text-slate-50" data-i18n="edu_emba_badge">Promotion 2025</span>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium" data-i18n="edu_emba_field">Administration et gestion des affaires, général</p>
+                            <p class="text-xs text-slate-600 dark:text-slate-400" data-i18n="edu_emba_desc">Stratégie d'entreprise, gouvernance et transformation digitale</p>
                         </div>
                     </div>
 
                     <!-- Master 2 -->
-                    <div class="edu-card p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                        <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-xl bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 flex items-center justify-center text-lg shrink-0">
-                                <i class="fas fa-laptop-code" aria-hidden="true"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 mb-1" data-i18n="edu_msc_title">Master 2 (MSc) Informatique</h3>
-                                <p class="text-sm text-slate-700 dark:text-slate-300 font-medium" data-i18n="edu_msc_field">Ingénierie de Conception et Développement d'Applications</p>
-                                <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5" data-i18n="edu_msc_school">Université de Settat (MA)</p>
-                            </div>
-                        </div>
-                        <div class="sm:text-right shrink-0">
-                            <span class="inline-block font-mono tabular-nums text-xs font-semibold text-slate-600 dark:text-slate-400">2007 - 2009</span>
+                    <div class="edu-card py-4 flex flex-col sm:flex-row sm:items-baseline gap-2 sm:gap-6">
+                        <div class="w-28 shrink-0 font-mono tabular-nums text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-400">2007 - 2009</div>
+                        <div class="flex-1 space-y-1">
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="edu_msc_title">Master 2 (MSc) Informatique</h3>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium" data-i18n="edu_msc_field">Ingénierie de Conception et Développement d'Applications</p>
+                            <p class="text-xs text-slate-600 dark:text-slate-400" data-i18n="edu_msc_school">Université de Settat (MA)</p>
                         </div>
                     </div>
 
                     <!-- Maîtrise Maths -->
-                    <div class="edu-card p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                        <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-xl bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 flex items-center justify-center text-lg shrink-0">
-                                <i class="fas fa-square-root-variable" aria-hidden="true"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 mb-1" data-i18n="edu_math_title">Maîtrise Mathématiques Appliquées</h3>
-                                <p class="text-sm text-slate-700 dark:text-slate-300 font-medium" data-i18n="edu_math_field">Mathématiques Appliquées aux Sciences de l'Ingénieur</p>
-                                <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5" data-i18n="edu_math_school">Université de Mohammedia (MA)</p>
-                            </div>
-                        </div>
-                        <div class="sm:text-right shrink-0">
-                            <span class="inline-block font-mono tabular-nums text-xs font-semibold text-slate-600 dark:text-slate-400">2002 - 2007</span>
+                    <div class="edu-card py-4 flex flex-col sm:flex-row sm:items-baseline gap-2 sm:gap-6">
+                        <div class="w-28 shrink-0 font-mono tabular-nums text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-400">2002 - 2007</div>
+                        <div class="flex-1 space-y-1">
+                            <h3 class="text-base font-bold text-slate-900 dark:text-slate-50" data-i18n="edu_math_title">Maîtrise Mathématiques Appliquées</h3>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium" data-i18n="edu_math_field">Mathématiques Appliquées aux Sciences de l'Ingénieur</p>
+                            <p class="text-xs text-slate-600 dark:text-slate-400" data-i18n="edu_math_school">Université de Mohammedia (MA)</p>
                         </div>
                     </div>
 
                 </div>
 
                 <!-- Langues & Intérêts (Open typographic sidebar) -->
-                <div class="space-y-8">
+                <div class="lg:col-span-4 lg:border-l lg:border-slate-200 dark:lg:border-slate-800 lg:pl-7 space-y-6">
                     <!-- Langues -->
-                    <div class="border-t border-slate-200 dark:border-slate-800 pt-4 space-y-3">
-                        <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 flex items-center gap-2">
-                            <i class="fas fa-language text-brand-700 dark:text-brand-400" aria-hidden="true"></i> <span data-i18n="lang_title">Langues</span>
+                    <div class="print-avoid-break space-y-2.5">
+                        <h3 class="text-sm font-bold text-slate-900 dark:text-slate-50 flex items-center gap-2">
+                            <svg class="w-4 h-4 text-brand-700 dark:text-brand-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                            <span data-i18n="lang_title">Langues</span>
                         </h3>
                         <div class="divide-y divide-slate-200/80 dark:divide-slate-800/80 text-sm">
                             <div class="flex justify-between items-center py-2">
@@ -1323,50 +1219,89 @@
                     </div>
 
                     <!-- Intérêts -->
-                    <div class="border-t border-slate-200 dark:border-slate-800 pt-4 space-y-3">
-                        <h3 class="text-base font-bold text-slate-900 dark:text-slate-50 flex items-center gap-2">
-                            <i class="fas fa-compass text-brand-700 dark:text-brand-400" aria-hidden="true"></i> <span data-i18n="interests_title">Centres d'intérêt</span>
+                    <div class="print-avoid-break border-t border-slate-200 dark:border-slate-800 pt-4 space-y-2.5">
+                        <h3 class="text-sm font-bold text-slate-900 dark:text-slate-50 flex items-center gap-2">
+                            <svg class="w-4 h-4 text-brand-700 dark:text-brand-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                            <span data-i18n="interests_title">Centres d'intérêt</span>
                         </h3>
-                        <div class="flex flex-wrap gap-2 text-xs">
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 font-medium" data-i18n="interests_running">Running &amp; Trail</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 font-medium" data-i18n="interests_reading">Lecture &amp; Veille IA</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 font-medium" data-i18n="interests_gastronomy">Gastronomie &amp; Cuisine</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 font-medium" data-i18n="interests_mentoring">Mentoring &amp; Hackathons</span>
-                        </div>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-2 h-2 rounded-full bg-brand-700 dark:bg-brand-400 shrink-0" aria-hidden="true"></span>
+                                <span class="font-medium text-slate-800 dark:text-slate-200" data-i18n="interests_running">Running &amp; Trail</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-2 h-2 rounded-full bg-brand-700 dark:bg-brand-400 shrink-0" aria-hidden="true"></span>
+                                <span class="font-medium text-slate-800 dark:text-slate-200" data-i18n="interests_reading">Lecture &amp; Veille IA</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-2 h-2 rounded-full bg-brand-700 dark:bg-brand-400 shrink-0" aria-hidden="true"></span>
+                                <span class="font-medium text-slate-800 dark:text-slate-200" data-i18n="interests_gastronomy">Gastronomie &amp; Cuisine</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-2 h-2 rounded-full bg-brand-700 dark:bg-brand-400 shrink-0" aria-hidden="true"></span>
+                                <span class="font-medium text-slate-800 dark:text-slate-200" data-i18n="interests_mentoring">Mentoring &amp; Hackathons</span>
+                            </li>
+                        </ul>
                     </div>
                 </div>
 
             </div>
         </section>
 
-        <!-- CONTACT SECTION (Asymmetric Closing Band) -->
-        <section id="contact" class="border-t border-slate-200 dark:border-slate-800 pt-12 pb-2 reveal-section">
-            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
-                <div class="space-y-3 max-w-xl">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-50 tracking-tight" data-i18n="contact_title">
-                        Échangeons sur vos projets &amp; architectures
-                    </h2>
-                    <p class="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed max-w-[60ch]" data-i18n="contact_desc">
-                        Disponible pour des missions de conseil, direction d'architecture SI, intégration de l'Intelligence Artificielle ou conférences techniques.
-                    </p>
-                    <p class="text-xs text-slate-600 dark:text-slate-400 font-medium" data-i18n="contact_location">
-                        Localisation : Paris, Île-de-France • Déplacements &amp; Télétravail acceptés
-                    </p>
+        <!-- CONTACT SECTION (Primary Action + Two Open Channel Columns) -->
+        <section id="contact" class="print-avoid-break border-t border-slate-200 dark:border-slate-800 pt-12 pb-2 reveal-section">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-6 space-y-4">
+                    <div class="space-y-2.5">
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-50 tracking-tight" data-i18n="contact_title">
+                            Échangeons sur vos projets &amp; architectures
+                        </h2>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed max-w-[52ch]" data-i18n="contact_desc">
+                            Disponible pour des missions de conseil, direction d'architecture SI, intégration de l'Intelligence Artificielle ou conférences techniques.
+                        </p>
+                    </div>
+                    <div class="pt-1">
+                        <a href="#" class="protected-contact-email inline-flex items-center gap-2.5 px-6 py-3 min-h-[44px] rounded-xl bg-brand-700 hover:bg-brand-800 text-slate-50 font-semibold text-sm shadow-sm transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" title="Envoyer un email" data-i18n-attr="title:contact_email_title">
+                            <svg class="w-4 h-4 shrink-0 text-slate-50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <span class="text-slate-50" data-i18n="contact_btn_send">Envoyer un email</span>
+                        </a>
+                    </div>
                 </div>
 
-                <div class="flex flex-wrap items-center gap-3 shrink-0">
-                    <a href="#" class="protected-contact-email inline-flex items-center gap-2.5 px-6 py-3 min-h-[44px] rounded-xl bg-brand-700 hover:bg-brand-800 text-slate-50 font-semibold text-sm shadow-sm transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" title="Envoyer un email" data-i18n-attr="title:contact_email_title">
-                        <i class="fas fa-envelope text-slate-50" aria-hidden="true"></i>
-                        <span class="text-slate-50" data-i18n="contact_btn_send">Envoyer un email</span>
-                    </a>
-                    <a href="#" class="protected-contact-phone inline-flex items-center gap-2.5 px-5 py-3 min-h-[44px] rounded-xl bg-slate-100 dark:bg-slate-900 hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-100 font-semibold text-sm border border-slate-200 dark:border-slate-800 transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" title="Appeler par téléphone" data-i18n-attr="title:contact_phone_title">
-                        <i class="fas fa-phone text-brand-700 dark:text-brand-400" aria-hidden="true"></i>
-                        <span class="contact-phone-text">06 •• •• •• ••</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/soufiane-khattab/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-5 py-3 min-h-[44px] rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-slate-100 dark:hover:bg-slate-200 text-slate-50 dark:text-slate-900 font-semibold text-sm transition-all duration-200 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500" aria-label="Profil LinkedIn de Soufiane KHATTAB" data-i18n-attr="aria-label:social_linkedin_label">
-                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
-                        <span>LinkedIn</span>
-                    </a>
+                <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6 pt-1">
+                    <!-- Direct Phone & Availability -->
+                    <div class="border-l border-slate-200 dark:border-slate-800 pl-5 space-y-2.5">
+                        <div class="text-brand-700 dark:text-brand-400">
+                            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <h3 class="text-sm font-bold text-slate-900 dark:text-slate-50" data-i18n="contact_direct_title">Ligne directe &amp; Mobilité</h3>
+                        <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="contact_location">
+                            Localisation : Paris, Île-de-France • Déplacements &amp; Télétravail acceptés
+                        </p>
+                        <div class="pt-1">
+                            <a href="#" class="protected-contact-phone inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-brand-700 dark:text-brand-400 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded group/lnk" title="Appeler par téléphone" data-i18n-attr="title:contact_phone_title">
+                                <span class="contact-phone-text">06 •• •• •• ••</span>
+                                <svg class="w-3.5 h-3.5 shrink-0 group-hover/lnk:translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- LinkedIn Profile -->
+                    <div class="border-l border-slate-200 dark:border-slate-800 pl-5 space-y-2.5">
+                        <div class="text-brand-700 dark:text-brand-400">
+                            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </div>
+                        <h3 class="text-sm font-bold text-slate-900 dark:text-slate-50" data-i18n="contact_linkedin_title">Profil LinkedIn</h3>
+                        <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="contact_linkedin_desc">
+                            Parcours détaillé, recommandations et prise de contact directe.
+                        </p>
+                        <div class="pt-1">
+                            <a href="https://www.linkedin.com/in/soufiane-khattab/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-700 dark:text-brand-400 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded group/lnk" aria-label="Profil LinkedIn de Soufiane KHATTAB" data-i18n-attr="aria-label:social_linkedin_label">
+                                <span data-i18n="contact_linkedin_cta">Ouvrir LinkedIn</span>
+                                <svg class="w-3.5 h-3.5 shrink-0 group-hover/lnk:translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -1374,17 +1309,19 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="border-t border-slate-200/80 dark:border-slate-800/80 mt-16 py-8 text-center text-xs text-slate-600 dark:text-slate-400">
+    <footer class="border-t border-slate-200/80 dark:border-slate-800/80 mt-10 py-8 text-center text-xs text-slate-600 dark:text-slate-400">
         <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div data-i18n-html="true" data-i18n="footer_copyright">
                 © 2026 <strong>Soufiane KHATTAB</strong> - Solution &amp; AI Architect
             </div>
             <div class="flex items-center gap-4">
-                <a href="https://github.com/kayosoufiane/kayosoufiane.github.io" target="_blank" rel="noopener noreferrer" class="hover:text-brand-700 dark:hover:text-brand-400 transition-colors">
-                    <i class="fab fa-github mr-1" aria-hidden="true"></i> <span data-i18n="footer_source">Code source</span>
+                <a href="https://github.com/kayosoufiane/kayosoufiane.github.io" target="_blank" rel="noopener noreferrer" class="hover:text-brand-700 dark:hover:text-brand-400 transition-colors inline-flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                    <span data-i18n="footer_source">Code source</span>
                 </a>
                 <button id="scroll-top-btn" type="button" aria-label="Revenir en haut de la page" data-i18n-attr="aria-label:footer_top_label" class="hover:text-brand-700 dark:hover:text-brand-400 transition-colors flex items-center gap-1.5 py-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded">
-                    <i class="fas fa-arrow-up" aria-hidden="true"></i> <span data-i18n="footer_top">Haut de page</span>
+                    <svg class="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+                    <span data-i18n="footer_top">Haut de page</span>
                 </button>
             </div>
         </div>

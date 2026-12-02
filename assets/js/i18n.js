@@ -50,10 +50,18 @@
             hero_tag_emba: "Executive MBA 2025",
             hero_btn_email: "Contact email",
             hero_btn_phone: "Téléphone",
+            hero_strength_k8s: "Kubernetes (CKAD)",
+            hero_strength_ai: "Azure AI Engineer",
+            hero_strength_togaf: "TOGAF & Microservices",
+            hero_strength_emba: "Executive MBA 2025",
             hero_metric_exp_label: "Années d'Expérience",
+            hero_metric_exp_proof: "Conception SI, Cloud & architectures critiques en production.",
             hero_metric_clients_label: "Missions & Grands Comptes",
+            hero_metric_clients_proof: "AFD, CMA CGM, PwC, DILA, CACIB, Enedis.",
             hero_metric_certs_label: "Certifications Clés",
+            hero_metric_certs_proof: "CKAD, Azure AI, Jenkins Engineer, CSM, IBM Cloud.",
             hero_metric_vision_label: "Vision SI & Stratégie Métier",
+            hero_metric_vision_proof: "Urbanisme COMARCH, gouvernance et Executive MBA.",
 
             // Skills Section
             skills_section_title: "Domaines de Compétences",
@@ -211,6 +219,7 @@
             cert_orias_title_attr: "Consulter l'immatriculation sur le registre officiel ORIAS",
 
             // ORIAS Regulatory Card
+            cert_orias_eyebrow: "Agrément ORIAS",
             cert_orias_title: "Conseiller en Gestion de Patrimoine (CGP)",
             cert_orias_badge: "Activité exercée à titre accessoire",
             cert_orias_desc: "Intermédiaire d'Assurance, Banque et Finance immatriculé au registre officiel. Conseil patrimonial et investissements pour cadres & entrepreneurs.",
@@ -252,6 +261,10 @@
             contact_btn_send: "Envoyer un email",
             contact_btn_phone: "Téléphone",
             contact_location: "Localisation : Paris, Île-de-France • Déplacements & Télétravail acceptés",
+            contact_direct_title: "Ligne directe & Mobilité",
+            contact_linkedin_title: "Profil LinkedIn",
+            contact_linkedin_desc: "Parcours détaillé, recommandations et prise de contact directe.",
+            contact_linkedin_cta: "Ouvrir LinkedIn",
 
             // Footer
             footer_copyright: "© 2026 <strong>Soufiane KHATTAB</strong> - Solution &amp; AI Architect",
@@ -302,10 +315,18 @@
             hero_tag_emba: "Executive MBA 2025",
             hero_btn_email: "Contact Email",
             hero_btn_phone: "Phone",
+            hero_strength_k8s: "Kubernetes (CKAD)",
+            hero_strength_ai: "Azure AI Engineer",
+            hero_strength_togaf: "TOGAF & Microservices",
+            hero_strength_emba: "Executive MBA 2025",
             hero_metric_exp_label: "Years of Experience",
+            hero_metric_exp_proof: "Enterprise IT architecture, Cloud & production-critical systems.",
             hero_metric_clients_label: "Key Missions & Enterprise Clients",
+            hero_metric_clients_proof: "AFD, CMA CGM, PwC, DILA, CACIB, Enedis.",
             hero_metric_certs_label: "Key Certifications",
+            hero_metric_certs_proof: "CKAD, Azure AI, Jenkins Engineer, CSM, IBM Cloud.",
             hero_metric_vision_label: "360° IT Vision & Business Strategy",
+            hero_metric_vision_proof: "Architecture board governance, IT urbanization & Executive MBA.",
 
             // Skills Section
             skills_section_title: "Areas of Expertise",
@@ -463,6 +484,7 @@
             cert_orias_title_attr: "Check official ORIAS registration",
 
             // ORIAS Regulatory Card
+            cert_orias_eyebrow: "ORIAS Registration",
             cert_orias_title: "Wealth Management Advisor (CGP)",
             cert_orias_badge: "Secondary / Advisory Activity",
             cert_orias_desc: "Registered Insurance, Banking and Financial Intermediary. Wealth planning and strategic investments for executives & entrepreneurs.",
@@ -504,6 +526,10 @@
             contact_btn_send: "Send an email",
             contact_btn_phone: "Phone",
             contact_location: "Location: Paris, France • Remote & On-site consulting",
+            contact_direct_title: "Direct Line & Availability",
+            contact_linkedin_title: "LinkedIn Profile",
+            contact_linkedin_desc: "Detailed career record, recommendations, and direct messaging.",
+            contact_linkedin_cta: "Open LinkedIn",
 
             // Footer
             footer_copyright: "© 2026 <strong>Soufiane KHATTAB</strong> - Solution &amp; AI Architect",
