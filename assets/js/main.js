@@ -234,6 +234,48 @@
             var textSpan = el.querySelector('.contact-phone-text');
             if (textSpan) textSpan.textContent = phoneDisplay;
         });
+
+        var copyBtn = document.getElementById('copy-email-btn');
+        var copyLabel = document.getElementById('copy-email-label');
+        var copyIcon = document.getElementById('copy-email-icon');
+        var copyCheck = document.getElementById('copy-email-check');
+        if (copyBtn && copyLabel) {
+            var resetTimer = null;
+            copyBtn.addEventListener('click', function () {
+                var showCopied = function () {
+                    var lang = document.documentElement.lang || 'fr';
+                    var dict = window.i18n && window.i18n.translations && window.i18n.translations[lang];
+                    copyLabel.textContent = (dict && dict.contact_btn_copied) ? dict.contact_btn_copied : 'Copié';
+                    if (copyIcon) copyIcon.classList.add('hidden');
+                    if (copyCheck) copyCheck.classList.remove('hidden');
+                    if (resetTimer) clearTimeout(resetTimer);
+                    resetTimer = setTimeout(function () {
+                        var curLang = document.documentElement.lang || 'fr';
+                        var curDict = window.i18n && window.i18n.translations && window.i18n.translations[curLang];
+                        copyLabel.textContent = (curDict && curDict.contact_btn_copy) ? curDict.contact_btn_copy : "Copier l'email";
+                        if (copyIcon) copyIcon.classList.remove('hidden');
+                        if (copyCheck) copyCheck.classList.add('hidden');
+                    }, 2000);
+                };
+
+                if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+                    navigator.clipboard.writeText(emailAddr).then(showCopied).catch(function () {
+                        showCopied();
+                    });
+                } else {
+                    var ta = document.createElement('textarea');
+                    ta.value = emailAddr;
+                    ta.setAttribute('readonly', '');
+                    ta.style.position = 'fixed';
+                    ta.style.opacity = '0';
+                    document.body.appendChild(ta);
+                    ta.select();
+                    try { document.execCommand('copy'); } catch (e) {}
+                    document.body.removeChild(ta);
+                    showCopied();
+                }
+            });
+        }
     }
 
     function boot() {
