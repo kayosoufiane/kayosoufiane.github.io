@@ -66,6 +66,7 @@
         function setActiveLink(activeId) {
             navLinks.forEach(function (link) {
                 var isActive = link.getAttribute('href') === '#' + activeId;
+                link.classList.toggle('is-active', isActive);
                 link.classList.toggle('text-brand-700', isActive);
                 link.classList.toggle('dark:text-brand-400', isActive);
                 link.classList.toggle('font-semibold', isActive);
@@ -135,6 +136,13 @@
             cards.forEach(function (card) {
                 var visible = category === 'all' || card.dataset.cat === category;
                 card.classList.toggle('hidden', !visible);
+                if (visible) {
+                    card.classList.remove('skill-entering');
+                    if (typeof card.offsetWidth === 'number') {
+                        void card.offsetWidth;
+                    }
+                    card.classList.add('skill-entering');
+                }
             });
         }
 
@@ -188,6 +196,49 @@
                     labelEl.textContent = window.i18n.translations[currentLang][nextKey];
                 }
             }
+        });
+    }
+
+    function initCaseStudyNavigation() {
+        var jumpBtns = document.querySelectorAll('.case-jump-btn');
+        if (!jumpBtns.length) return;
+
+        jumpBtns.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var cardId = btn.dataset && btn.dataset.targetCard;
+                var panelId = btn.dataset && btn.dataset.targetPanel;
+                var targetCard = cardId ? document.getElementById(cardId) : null;
+
+                if (panelId) {
+                    var panel = document.getElementById(panelId);
+                    var accBtn = document.querySelector('.exp-accordion-btn[aria-controls="' + panelId + '"]');
+                    if (panel && panel.classList.contains('hidden')) {
+                        panel.classList.remove('hidden');
+                        if (accBtn) {
+                            accBtn.setAttribute('aria-expanded', 'true');
+                            var icon = accBtn.querySelector('.exp-accordion-icon');
+                            if (icon) icon.classList.add('rotate-180');
+                        }
+                    }
+                }
+
+                if (targetCard) {
+                    if (typeof targetCard.scrollIntoView === 'function') {
+                        targetCard.scrollIntoView({
+                            behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+                            block: 'center'
+                        });
+                    }
+                    targetCard.classList.remove('mission-highlight');
+                    if (typeof targetCard.offsetWidth === 'number') {
+                        void targetCard.offsetWidth;
+                    }
+                    targetCard.classList.add('mission-highlight');
+                    setTimeout(function () {
+                        targetCard.classList.remove('mission-highlight');
+                    }, 1200);
+                }
+            });
         });
     }
 
@@ -246,6 +297,7 @@
                     var lang = document.documentElement.lang || 'fr';
                     var dict = window.i18n && window.i18n.translations && window.i18n.translations[lang];
                     copyLabel.textContent = (dict && dict.contact_btn_copied) ? dict.contact_btn_copied : 'Copié';
+                    copyBtn.classList.add('border-emerald-500/40', 'bg-emerald-500/10');
                     if (copyIcon) copyIcon.classList.add('hidden');
                     if (copyCheck) copyCheck.classList.remove('hidden');
                     if (resetTimer) clearTimeout(resetTimer);
@@ -253,6 +305,7 @@
                         var curLang = document.documentElement.lang || 'fr';
                         var curDict = window.i18n && window.i18n.translations && window.i18n.translations[curLang];
                         copyLabel.textContent = (curDict && curDict.contact_btn_copy) ? curDict.contact_btn_copy : "Copier l'email";
+                        copyBtn.classList.remove('border-emerald-500/40', 'bg-emerald-500/10');
                         if (copyIcon) copyIcon.classList.remove('hidden');
                         if (copyCheck) copyCheck.classList.add('hidden');
                     }, 2000);
@@ -286,6 +339,7 @@
         initSkillFilters();
         initExperienceAccordions();
         initEarlierExperiencesAccordion();
+        initCaseStudyNavigation();
         initActions();
         initProtectedContacts();
     }
